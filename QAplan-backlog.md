@@ -1014,31 +1014,31 @@ Project BackLog to complete the QA Plan
 <table border="1" cellspacing="0" cellpadding="0" width="820">
     <tbody>
         <tr>
-            <td width="34" valign="top">
+            <th width="34" valign="top">
                 <p align="center">
                     Nr
                 </p>
-            </td>
-            <td width="138" valign="top">
+            </th>
+            <th width="138" valign="top">
                 <p align="center">
                     Date
                 </p>
-            </td>
-            <td width="203" valign="top">
+            </th>
+            <th width="203" valign="top">
                 <p>
                     Back log IDs Implemented
                 </p>
-            </td>
-            <td width="209" valign="top">
+            </th>
+            <th width="209" valign="top">
                 <p align="center">
                     Responsible
                 </p>
-            </td>
-            <td width="236" valign="top">
+            </th>
+            <th width="236" valign="top">
                 <p align="center">
                     Contributors/Reviewerws
                 </p>
-            </td>
+            </th>
         </tr>
         <tr>
             <td width="34" valign="top">
