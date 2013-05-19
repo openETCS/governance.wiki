@@ -2,7 +2,7 @@ Project BackLog to complete the QA Plan
 
 <table border="1" cellspacing="0" cellpadding="0" width="864">
     <tbody>
-        <tr>
+        <tr style="text-weight:bold">
             <td width="31" valign="top">
                 <p align="center">
                     ID
