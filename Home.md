@@ -14,5 +14,5 @@ One of the most important activities for quality assurance is a sound review pro
 #### [Providing your Input (Issue Tracker)](https://github.com/openETCS/governance/issues?state=open) 
 An open project lives from an active community, which provides feed back, critique, recommendations, etc. in order to improve the product or process. Therefore this project welcomes any kind of feed back. For that we have a process which relies on the GitHub issue tracker. Please provide your feed back by making use of this [Issue Tracker](https://github.com/openETCS/governance/issues?state=open). In order to make sure that we can identify you, you must register with GitHub and get a GitHub account. This is free of charge. If you want to contribute with larger contributions you have to register with the openETCS project office.
 #### KRH
-#### [QAPlan Baklog](https://github.com/openETCS/governance/issues?state=open) 
+#### [QAPlan Baklog](https://github.com/openETCS/governance/wiki/QAplan-backlog) 
 Project BackLog to complete the QA Plan
