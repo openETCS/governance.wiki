@@ -33,7 +33,7 @@ Project BackLog to complete the QA Plan
                     Deadline for Implementation
                 </p>
             </th>
-            <th width="157" valign="top">
+            <th width="100" valign="top">
                 <p align="center">
                     Contributors/Reviewers
                 </p>
