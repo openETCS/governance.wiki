@@ -1,46 +1,48 @@
+Project BackLog to complete the Revision/Review processes
+
 <table border="1" cellspacing="0" cellpadding="0" width="810">
     <tbody>
         <tr>
-            <td width="31" valign="top">
+            <th width="31" valign="top">
                 <p align="center">
                     ID
                 </p>
-            </td>
-            <td width="92" valign="top">
+            </th>
+            <th width="92" valign="top">
                 <p align="center">
                     Chapter of the Revision
                 </p>
-            </td>
-            <td width="172" valign="top">
+            </th>
+            <th width="172" valign="top">
                 <p align="center">
                     Description
                 </p>
-            </td>
-            <td width="124" valign="top">
+            </th>
+            <th width="124" valign="top">
                 <p align="center">
                     Responsible for implementation
                 </p>
-            </td>
-            <td width="110" valign="top">
+            </th>
+            <th width="110" valign="top">
                 <p align="center">
                     Status of implementation
                 </p>
-            </td>
-            <td width="111" valign="top">
+            </th>
+            <th width="111" valign="top">
                 <p align="center">
                     Deadline for Implementation
                 </p>
-            </td>
-            <td width="94" valign="top">
+            </th>
+            <th width="94" valign="top">
                 <p align="center">
                     Reviewers
                 </p>
-            </td>
-            <td width="76" valign="top">
+            </th>
+            <th width="76" valign="top">
                 <p align="center">
                     Priority
                 </p>
-            </td>
+            </th>
         </tr>
         <tr>
             <td width="31" valign="top">
