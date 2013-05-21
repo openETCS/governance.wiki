@@ -3,46 +3,46 @@ Project BackLog to complete the QA Plan
 <table border="1" cellspacing="0" cellpadding="0" width="810">
     <tbody>
         <tr>
-            <td width="31" valign="top">
+            <th width="31" valign="top">
                 <p align="center">
                     ID
                 </p>
-            </td>
-            <td width="92" valign="top">
+            </th>
+            <th width="92" valign="top">
                 <p align="center">
                     Chapter of the QAP
                 </p>
-            </td>
-            <td width="172" valign="top">
+            </th>
+            <th width="172" valign="top">
                 <p align="center">
                     Description
                 </p>
-            </td>
-            <td width="124" valign="top">
+            </th>
+            <th width="124" valign="top">
                 <p align="center">
                     Responsible for implementation
                 </p>
-            </td>
-            <td width="110" valign="top">
+            </th>
+            <th width="110" valign="top">
                 <p align="center">
                     Status of implementation
                 </p>
-            </td>
-            <td width="111" valign="top">
+            </th>
+            <th width="111" valign="top">
                 <p align="center">
                     Deadline for Implementation
                 </p>
-            </td>
-            <td width="94" valign="top">
+            </th>
+            <th width="94" valign="top">
                 <p align="center">
                     Contributors/Reviewers
                 </p>
-            </td>
-            <td width="76" valign="top">
+            </th>
+            <th width="76" valign="top">
                 <p align="center">
                     Priority
                 </p>
-            </td>
+            </th>
         </tr>
         <tr>
             <td width="31" valign="top">
@@ -1014,31 +1014,31 @@ Project BackLog to complete the QA Plan
 <table border="1" cellspacing="0" cellpadding="0" width="810">
     <tbody>
         <tr>
-            <td width="34" valign="top">
+            <th width="34" valign="top">
                 <p align="center">
                     Nr
                 </p>
-            </td>
-            <td width="138" valign="top">
+            </th>
+            <th width="138" valign="top">
                 <p align="center">
                     Date
                 </p>
-            </td>
-            <td width="203" valign="top">
+            </th>
+            <th width="203" valign="top">
                 <p>
                     Back log IDs Implemented
                 </p>
-            </td>
-            <td width="209" valign="top">
+            </th>
+            <th width="209" valign="top">
                 <p align="center">
                     Responsible
                 </p>
-            </td>
-            <td width="227" valign="top">
+            </th>
+            <th width="227" valign="top">
                 <p align="center">
                     Contributors/Reviewerws
                 </p>
-            </td>
+            </th>
         </tr>
         <tr>
             <td width="34" valign="top">
