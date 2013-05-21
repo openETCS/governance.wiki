@@ -9,7 +9,7 @@ For each weekly GotoMeeting notes will be taken and posted as LaTeX as well as P
 For all Project Cooperation Committee (PCC) meetings notes will be taken and posted as LaTeX as well as PDF formatted documents on this repository. Comments, remarks, or any change request should be posted within 30 days after the meeting by using the issue tracker, if possible at least 2 weeks before the next PCC meeting in oder to address this issue during the following meeting. Otherwise the meeting minutes are considered as generally accepted.
 #### [Quality Assurance Plan](https://github.com/openETCS/governance/tree/master/QA%20Plan)
 The Quality Assurance Plan (QA Plan) is currently under development and describes working processes and all kinds of quality aspects for the openETCS project. As long as the QA plan has not yet been finalized, equivalent rules and the [openETCS development process](https://github.com/openETCS/ecosystem/wiki) in analogy to the eclipse development process have to be applied. 
-The [QAPlan backlog](https://github.com/openETCS/governance/wiki/QAplan-backlog) provides a plan to develop the document.
+The [QA Plan backlog](https://github.com/openETCS/governance/wiki/QAplan-backlog) provides a plan to develop the document.
 #### [Review Process](https://github.com/openETCS/governance/tree/master/Review%20Process) 
 One of the most important activities for quality assurance is a sound review process for all kinds of documentation, software and other artifacts generated within this project. The [Review Process](https://github.com/openETCS/governance/tree/master/Review%20Process) provides a guideline on how to deal with it.
 #### [Providing your Input (Issue Tracker)](https://github.com/openETCS/governance/issues?state=open) 
