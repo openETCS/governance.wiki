@@ -3,46 +3,46 @@ Project BackLog to complete the QA Plan
 <table border="1" cellspacing="0" cellpadding="0" width="810">
     <tbody>
         <tr>
-            <th width="31" valign="top">
+            <td width="31" valign="top">
                 <p align="center">
                     ID
                 </p>
-            </th>
-            <th width="92" valign="top">
+            </td>
+            <td width="92" valign="top">
                 <p align="center">
                     Chapter of the QAP
                 </p>
-            </th>
-            <th width="172" valign="top">
+            </td>
+            <td width="172" valign="top">
                 <p align="center">
                     Description
                 </p>
-            </th>
-            <th width="124" valign="top">
+            </td>
+            <td width="124" valign="top">
                 <p align="center">
                     Responsible for implementation
                 </p>
-            </th>
-            <th width="110" valign="top">
+            </td>
+            <td width="110" valign="top">
                 <p align="center">
                     Status of implementation
                 </p>
-            </th>
-            <th width="111" valign="top">
+            </td>
+            <td width="111" valign="top">
                 <p align="center">
                     Deadline for Implementation
                 </p>
-            </th>
-            <th width="94" valign="top">
+            </td>
+            <td width="94" valign="top">
                 <p align="center">
                     Contributors/Reviewers
                 </p>
-            </th>
-            <th width="76" valign="top">
+            </td>
+            <td width="76" valign="top">
                 <p align="center">
                     Priority
                 </p>
-            </th>
+            </td>
         </tr>
         <tr>
             <td width="31" valign="top">
