@@ -1011,34 +1011,34 @@ Project BackLog to complete the QA Plan
 <p>
     QA Plan Deliveries
 </p>
-<table border="1" cellspacing="0" cellpadding="0" width="820">
+<table border="1" cellspacing="0" cellpadding="0" width="810">
     <tbody>
         <tr>
-            <th width="34" valign="top">
+            <td width="34" valign="top">
                 <p align="center">
                     Nr
                 </p>
-            </th>
-            <th width="138" valign="top">
+            </td>
+            <td width="138" valign="top">
                 <p align="center">
                     Date
                 </p>
-            </th>
-            <th width="203" valign="top">
+            </td>
+            <td width="203" valign="top">
                 <p>
                     Back log IDs Implemented
                 </p>
-            </th>
-            <th width="209" valign="top">
+            </td>
+            <td width="209" valign="top">
                 <p align="center">
                     Responsible
                 </p>
-            </th>
-            <th width="236" valign="top">
+            </td>
+            <td width="227" valign="top">
                 <p align="center">
                     Contributors/Reviewerws
                 </p>
-            </th>
+            </td>
         </tr>
         <tr>
             <td width="34" valign="top">
@@ -1061,7 +1061,7 @@ Project BackLog to complete the QA Plan
                     SQS, IT
                 </p>
             </td>
-            <td width="236" valign="top">
+            <td width="227" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
@@ -1088,10 +1088,22 @@ Project BackLog to complete the QA Plan
                     SQS, IT
                 </p>
             </td>
-            <td width="236" valign="top">
+            <td width="227" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="34" valign="top">
+            </td>
+            <td width="138" valign="top">
+            </td>
+            <td width="203" valign="top">
+            </td>
+            <td width="209" valign="top">
+            </td>
+            <td width="227" valign="top">
             </td>
         </tr>
     </tbody>
