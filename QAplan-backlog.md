@@ -1094,17 +1094,5 @@ Project BackLog to complete the QA Plan
                 </p>
             </td>
         </tr>
-        <tr>
-            <td width="34" valign="top">
-            </td>
-            <td width="138" valign="top">
-            </td>
-            <td width="203" valign="top">
-            </td>
-            <td width="209" valign="top">
-            </td>
-            <td width="227" valign="top">
-            </td>
-        </tr>
     </tbody>
 </table>
