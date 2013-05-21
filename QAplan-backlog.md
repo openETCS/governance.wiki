@@ -1,48 +1,48 @@
 Project BackLog to complete the QA Plan
 
-<table border="1" cellspacing="0" cellpadding="0" width="864">
+<table border="1" cellspacing="0" cellpadding="0" width="810">
     <tbody>
         <tr>
-            <th width="31" valign="top">
+            <td width="31" valign="top">
                 <p align="center">
                     ID
                 </p>
-            </th>
-            <th width="92" valign="top">
+            </td>
+            <td width="92" valign="top">
                 <p align="center">
                     Chapter of the QAP
                 </p>
-            </th>
-            <th width="172" valign="top">
+            </td>
+            <td width="172" valign="top">
                 <p align="center">
                     Description
                 </p>
-            </th>
-            <th width="124" valign="top">
+            </td>
+            <td width="124" valign="top">
                 <p align="center">
                     Responsible for implementation
                 </p>
-            </th>
-            <th width="110" valign="top">
+            </td>
+            <td width="110" valign="top">
                 <p align="center">
                     Status of implementation
                 </p>
-            </th>
-            <th width="111" valign="top">
+            </td>
+            <td width="111" valign="top">
                 <p align="center">
                     Deadline for Implementation
                 </p>
-            </th>
-            <th width="100" valign="top">
+            </td>
+            <td width="94" valign="top">
                 <p align="center">
                     Contributors/Reviewers
                 </p>
-            </th>
-            <th width="67" valign="top">
+            </td>
+            <td width="76" valign="top">
                 <p align="center">
                     Priority
                 </p>
-            </th>
+            </td>
         </tr>
         <tr>
             <td width="31" valign="top">
@@ -75,12 +75,12 @@ Project BackLog to complete the QA Plan
                     16.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     None
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -122,7 +122,7 @@ Project BackLog to complete the QA Plan
                     17.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     SQS, IT
                 </p>
@@ -130,7 +130,7 @@ Project BackLog to complete the QA Plan
                     All
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -178,12 +178,12 @@ Project BackLog to complete the QA Plan
                     22.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     All
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
             </td>
         </tr>
         <tr>
@@ -211,9 +211,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -250,12 +250,12 @@ Project BackLog to complete the QA Plan
                     16.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bern Hekele
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -292,12 +292,12 @@ Project BackLog to complete the QA Plan
                     17.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bernd Hakele
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -334,12 +334,12 @@ Project BackLog to complete the QA Plan
                     17.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -376,12 +376,12 @@ Project BackLog to complete the QA Plan
                     17.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -412,9 +412,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -445,9 +445,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -484,12 +484,12 @@ Project BackLog to complete the QA Plan
                     17.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -520,9 +520,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -553,9 +553,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -592,9 +592,9 @@ Project BackLog to complete the QA Plan
                     17.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -631,9 +631,9 @@ Project BackLog to complete the QA Plan
                     22.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -667,9 +667,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -703,9 +703,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -739,9 +739,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -778,7 +778,7 @@ Project BackLog to complete the QA Plan
                     22.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
@@ -786,7 +786,7 @@ Project BackLog to complete the QA Plan
                     Jan Welte
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -823,9 +823,9 @@ Project BackLog to complete the QA Plan
                     22.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -856,9 +856,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     Medium
                 </p>
@@ -889,9 +889,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -928,12 +928,12 @@ Project BackLog to complete the QA Plan
                     22.05.2013
                 </p>
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -964,9 +964,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
                 <p>
                     High
                 </p>
@@ -1000,9 +1000,9 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
             </td>
-            <td width="157" valign="top">
+            <td width="94" valign="top">
             </td>
-            <td width="67" valign="top">
+            <td width="76" valign="top">
             </td>
         </tr>
     </tbody>
