@@ -476,7 +476,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="110" valign="top">
                 <p>
-                    In process
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
@@ -584,7 +584,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="110" valign="top">
                 <p>
-                    In process
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
@@ -623,7 +623,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
