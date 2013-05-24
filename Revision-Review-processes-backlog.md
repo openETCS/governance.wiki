@@ -67,7 +67,8 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    Revision process done / Review process avilable by the end of the day
+
                 </p>
             </td>
             <td width="111" valign="top">
