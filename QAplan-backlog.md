@@ -175,7 +175,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
                 <p>
-                    22.05.2013
+                    30.05.2013
                 </p>
             </td>
             <td width="94" valign="top">
