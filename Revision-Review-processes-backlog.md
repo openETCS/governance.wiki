@@ -67,8 +67,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    Revision process done / Review process avilable by the end of the day
-
+                   Done
                 </p>
             </td>
             <td width="111" valign="top">
@@ -110,7 +109,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    Revision process available in Github / Review process shall be available by the end of the day
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
@@ -194,7 +193,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
