@@ -110,7 +110,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    Revision process available in Github / Review process shall be available by the end of the day
                 </p>
             </td>
             <td width="111" valign="top">
