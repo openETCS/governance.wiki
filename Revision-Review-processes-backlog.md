@@ -235,7 +235,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
@@ -277,7 +277,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
