@@ -1013,7 +1013,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="92" valign="top">
                 <p>
-                    Abbreviations and Naming Conventions
+                    All, Chapter 1
                 </p>
             </td>
             <td width="172" valign="top">
@@ -1025,6 +1025,39 @@ Project BackLog to complete the QA Plan
             <td width="124" valign="top">
                 <p>
                     Bernd Hekele
+                </p>
+            </td>
+            <td width="110" valign="top">
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+ <tr>
+            <td width="31" valign="top">
+                <p>
+                    26
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Procedures
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Code Review Process
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    ??
                 </p>
             </td>
             <td width="110" valign="top">
