@@ -957,7 +957,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Bernd Hekele??
+                    Bernd Hekele
                 </p>
             </td>
             <td width="110" valign="top">
