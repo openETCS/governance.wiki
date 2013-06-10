@@ -373,7 +373,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
                 <p>
-                    17.05.2013
+                    14.05.2013
                 </p>
             </td>
             <td width="94" valign="top">
@@ -775,7 +775,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
                 <p>
-                    28.05.2013
+                    14.06.2013
                 </p>
             </td>
             <td width="94" valign="top">
@@ -820,7 +820,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
                 <p>
-                    28.05.2013
+                    14.06.2013
                 </p>
             </td>
             <td width="94" valign="top">
@@ -925,7 +925,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="111" valign="top">
                 <p>
-                    28.05.2013
+                    14.05.2013
                 </p>
             </td>
             <td width="94" valign="top">
