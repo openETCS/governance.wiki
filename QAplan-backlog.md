@@ -438,7 +438,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Jan Welte??
+                    Jan Welte. Addressed 11/06/2013
                 </p>
             </td>
             <td width="110" valign="top">
@@ -513,7 +513,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Merlin Polkam??
+                    Merlin Polkam. Addressed 11/06/2013
                 </p>
             </td>
             <td width="110" valign="top">
@@ -546,7 +546,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Jan Welte??
+                    Jan Welte. Addressed 11/06/2013
                 </p>
             </td>
             <td width="110" valign="top">
@@ -660,7 +660,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Marielle Petit-Doche??
+                    Marielle Petit-Doche. Addressed 11/06/2013
                 </p>
             </td>
             <td width="110" valign="top">
@@ -696,7 +696,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Merlin Polkam??
+                    Merlin Polkam. Addressed 11/06/2013
                 </p>
             </td>
             <td width="110" valign="top">
@@ -732,7 +732,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Jan Welte??
+                    Jan Welte. Addressed 11/06/2013
                 </p>
             </td>
             <td width="110" valign="top">
