@@ -1188,8 +1188,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="209" valign="top">
                 <p>
-                    Marielle Petit-Doche
-SQS, IT
+                    Marielle Petit-Doche; SQS, IT
                 </p> 
             </td>
             <td width="227" valign="top">
