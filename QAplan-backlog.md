@@ -665,8 +665,16 @@ Project BackLog to complete the QA Plan
                 </p>
             </td>
             <td width="110" valign="top">
+<p>
+                    In Progress
+                </p>
+
             </td>
             <td width="111" valign="top">
+             <p>
+                    21/06/2013 First Contributions
+                </p>
+
             </td>
             <td width="94" valign="top">
             </td>
