@@ -204,7 +204,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Jan Welte??
+                    Bernd Hekele
                 </p>
             </td>
             <td width="110" valign="top">
@@ -439,6 +439,7 @@ Project BackLog to complete the QA Plan
             <td width="124" valign="top">
                 <p>
                     Jan Welte. Addressed 11/06/2013
+                    Accepted
                 </p>
             </td>
             <td width="110" valign="top">
@@ -660,7 +661,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Marielle Petit-Doche. Addressed 11/06/2013
+                    Marielle Petit-Doche. Addressed 11/06/2013 Accepted
                 </p>
             </td>
             <td width="110" valign="top">
@@ -732,7 +733,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    Jan Welte. Addressed 11/06/2013
+                    Jan Welte. Addressed 11/06/2013 Accepted
                 </p>
             </td>
             <td width="110" valign="top">
