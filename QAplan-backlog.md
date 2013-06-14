@@ -1146,7 +1146,7 @@ Project BackLog to complete the QA Plan
         <tr>
             <td width="34" valign="top">
                 <p>
-                    1
+                    2
                 </p>
             </td>
             <td width="138" valign="top">
@@ -1170,5 +1170,34 @@ Project BackLog to complete the QA Plan
                 </p>
             </td>
         </tr>
+<tr>
+            <td width="34" valign="top">
+                <p>
+                    3
+                </p>
+            </td>
+            <td width="138" valign="top">
+                <p>
+                    21.06.2013
+                </p>
+            </td>
+            <td width="203" valign="top">
+                <p>
+                    15
+                </p>
+            </td>
+            <td width="209" valign="top">
+                <p>
+                    Marielle Petit-Doche
+SQS, IT
+                </p> 
+            </td>
+            <td width="227" valign="top">
+                <p>
+                    Bernd Hekele
+                </p>
+            </td>
+        </tr>
+
     </tbody>
 </table>
