@@ -148,7 +148,7 @@
             </td>
             <td width="430" valign="top">
                 <p>
-                    <a href="https://github.com/openETCS/governance/tree/RC_ReviewProcess_01/Review%20Process">
+                    <a href="https://github.com/openETCS/governance/tree/master/Review%20Process">
                         ReviewProcess
                     </a>
                 </p>
@@ -207,7 +207,7 @@
             </td>
             <td width="430" valign="top">
                 <p>
-                    <a href="https://github.com/openETCS/governance/tree/RC_ReviewProcess_01/Review%20Process">
+                    <a href="https://github.com/openETCS/governance/tree/master/Review%20Process">
                         ReviewProcess
                     </a>
                 </p>
@@ -266,7 +266,7 @@
             </td>
             <td width="430" valign="top">
                 <p>
-                    <a href="https://github.com/openETCS/governance/tree/RC_ReviewProcess_01/Review%20Process">
+                    <a href="https://github.com/openETCS/governance/tree/master/Review%20Process">
                         ReviewProcess
                     </a>
                 </p>
