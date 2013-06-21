@@ -282,12 +282,51 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="111" valign="top">
                 <p>
-                    04.06.2013
+                    06.06.2013
                 </p>
             </td>
             <td width="94" valign="top">
                 <p>
-                    -
+                    Done
+                </p>
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+<tr>
+            <td width="31" valign="top">
+                <p>
+                    6
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Planned Reviews
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Templates design for the Review Plan
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    SQS
+                </p>
+            </td>
+            <td width="110" valign="top">
+                <p>
+                    ToDo
+                </p>
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    28/06/2013
                 </p>
             </td>
             <td width="76" valign="top">
@@ -299,7 +338,7 @@ Project BackLog to complete the Revision/Review processes
         <tr>
             <td width="31" valign="top">
                 <p>
-                    6
+                    7
                 </p>
             </td>
             <td width="92" valign="top">
