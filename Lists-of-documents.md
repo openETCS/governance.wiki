@@ -105,7 +105,7 @@
             </td>
             <td width="53" valign="top">
                 <p>
-                    0.5
+                    0.2.1
                 </p>
             </td>
             <td width="63" valign="top">
@@ -164,7 +164,7 @@
             </td>
             <td width="53" valign="top">
                 <p>
-                    0.6
+                    0.2.1
                 </p>
             </td>
             <td width="63" valign="top">
@@ -223,7 +223,7 @@
             </td>
             <td width="53" valign="top">
                 <p>
-                    0.0.2
+                    0.2.0
                 </p>
             </td>
             <td width="63" valign="top">
