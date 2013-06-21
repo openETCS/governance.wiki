@@ -282,7 +282,7 @@
             </td>
             <td width="53" valign="top">
                 <p>
-                    0.0.1
+                    0.1.0
                 </p>
             </td>
             <td width="63" valign="top">
