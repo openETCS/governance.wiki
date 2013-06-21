@@ -294,7 +294,7 @@
             </td>
             <td width="66" valign="top">
                 <p>
-                    In progress
+                    Under revision
                 </p>
             </td>
             <td width="95" valign="top">
@@ -303,6 +303,11 @@
                 </p>
             </td>
             <td width="430" valign="top">
+ <p>
+                    <a href="https://github.com/openETCS/governance/tree/RC_ChangeProblemManagementProcess_0.1.0/Change-Problem%20Process">
+                        ChangeProblemProcess
+                    </a>
+                </p>
             </td>
         </tr>
         <tr>
