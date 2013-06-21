@@ -287,7 +287,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="94" valign="top">
                 <p>
-                    Done
+                    All
                 </p>
             </td>
             <td width="76" valign="top">
@@ -323,10 +323,13 @@ Project BackLog to complete the Revision/Review processes
                 </p>
             </td>
             <td width="111" valign="top">
+                <p>
+                    28.06.2013
+                </p>
             </td>
             <td width="94" valign="top">
                 <p>
-                    28/06/2013
+                    All
                 </p>
             </td>
             <td width="76" valign="top">
