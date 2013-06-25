@@ -891,12 +891,18 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    ??
+                    Jürgen Weiss
                 </p>
             </td>
             <td width="110" valign="top">
+                <p>
+                    ToDo
+                </p>
             </td>
             <td width="111" valign="top">
+                <p>
+                    12.07.2013
+                </p>
             </td>
             <td width="94" valign="top">
             </td>
@@ -929,12 +935,12 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="110" valign="top">
                 <p>
-                    In process
+                    Done
                 </p>
             </td>
             <td width="111" valign="top">
                 <p>
-                    14.05.2013
+                    19.06.2013
                 </p>
             </td>
             <td width="94" valign="top">
@@ -1081,6 +1087,171 @@ Project BackLog to complete the QA Plan
                 </p>
             </td>
         </tr>
+ <tr>
+            <td width="31" valign="top">
+                <p>
+                    27
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Procedures
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Training Process
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    ??
+                </p>
+            </td>
+            <td width="110" valign="top">
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+ <tr>
+            <td width="31" valign="top">
+                <p>
+                    28
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Procedure
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    How to make a dissemination
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    Stefan Rieger
+                </p>
+            </td>
+            <td width="110" valign="top">
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+<tr>
+            <td width="31" valign="top">
+                <p>
+                    29
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Template
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Competence Matrix Template
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    ??
+                </p>
+            </td>
+            <td width="110" valign="top">
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+<tr>
+            <td width="31" valign="top">
+                <p>
+                    30
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Template
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Expert Database Template
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    ??
+                </p>
+            </td>
+            <td width="110" valign="top">
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+<tr>
+            <td width="31" valign="top">
+                <p>
+                    31
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Guidelines
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Expert Selection Guidelines
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    ??
+                </p>
+            </td>
+            <td width="110" valign="top">
+            </td>
+            <td width="111" valign="top">
+            </td>
+            <td width="94" valign="top">
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
     </tbody>
 </table>
 
@@ -1151,7 +1322,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="138" valign="top">
                 <p>
-                    14.06.2013
+                    28.06.2013
                 </p>
             </td>
             <td width="203" valign="top">
