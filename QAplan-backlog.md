@@ -925,7 +925,7 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="172" valign="top">
                 <p>
-                    Error Management Process: review, complete and prepare.
+                    Fault Management Process: review, complete and prepare.
                 </p>
             </td>
             <td width="124" valign="top">
