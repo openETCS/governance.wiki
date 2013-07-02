@@ -1258,6 +1258,48 @@ Project BackLog to complete the QA Plan
                 </p>
             </td>
         </tr>
+<tr>
+            <td width="31" valign="top">
+                <p>
+                    32
+                </p>
+            </td>
+            <td width="92" valign="top">
+                <p>
+                    Procedure
+                </p>
+            </td>
+            <td width="172" valign="top">
+                <p>
+                    Nomenclature definition
+                </p>
+            </td>
+            <td width="124" valign="top">
+                <p>
+                    SQS
+                </p>
+            </td>
+            <td width="110" valign="top">
+                 <p>
+                    In process
+                </p>
+            </td>
+            <td width="111" valign="top">
+                 <p>
+                    12.07.2013
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    All
+                </p>
+            </td>
+            <td width="76" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
     </tbody>
 </table>
 
