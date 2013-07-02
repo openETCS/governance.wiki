@@ -309,7 +309,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="172" valign="top">
                 <p>
-                    Templates design for the Review Plan
+                    Template design for the Planned reviews
                 </p>
             </td>
             <td width="124" valign="top">
@@ -319,12 +319,12 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    In progress
                 </p>
             </td>
             <td width="111" valign="top">
                 <p>
-                    28.06.2013
+                    03.07.2013
                 </p>
             </td>
             <td width="94" valign="top">
