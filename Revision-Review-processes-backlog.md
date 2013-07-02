@@ -309,7 +309,7 @@ Project BackLog to complete the Revision/Review processes
             </td>
             <td width="172" valign="top">
                 <p>
-                    Template design for the Planned reviews
+                    Template design for planned reviews
                 </p>
             </td>
             <td width="124" valign="top">
