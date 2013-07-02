@@ -405,12 +405,18 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="124" valign="top">
                 <p>
-                    ??
+                    SQS
                 </p>
             </td>
             <td width="110" valign="top">
+                <p>
+                    3.1 Done
+                    3.2 To be discuss
+                </p>
             </td>
             <td width="111" valign="top">
+                    01.07.2013 for the 3.1; deadline for 3.2
+                    to be defined
             </td>
             <td width="94" valign="top">
             </td>
@@ -779,12 +785,12 @@ Project BackLog to complete the QA Plan
             </td>
             <td width="110" valign="top">
                 <p>
-                    ToDo
+                    In process
                 </p>
             </td>
             <td width="111" valign="top">
                 <p>
-                    14.06.2013
+                    12.07.2013
                 </p>
             </td>
             <td width="94" valign="top">
