@@ -5,6 +5,8 @@ Since rules are not falling out of the sky, we need to develop them and therefor
 ### Services & Resources provided:
 #### [Minutes of weekly scrum meetings](https://github.com/openETCS/governance/tree/master/scrumMeetings)
 For each weekly GotoMeeting notes will be taken and posted as LaTeX as well as PDF formatted documents on this repository. Comments, remarks, or any change request should be posted within 7 days after the meeting by using the issue tracker, if possible at least 24 hours before the next scum meeting in oder to address this issue during the following meeting. Otherwise the meeting minutes are considered as generally accepted.
+#### [Project Management] (https://github.com/openETCS/governance/wiki/Project-Management)
+Learning from WP7 and WP4 we now start to give an weekly overview on upcoming events and work done.
 #### [PCC Meeting Minutes](https://github.com/openETCS/governance/tree/master/PCC-Meetings) 
 For all Project Cooperation Committee (PCC) meetings notes will be taken and posted as LaTeX as well as PDF formatted documents on this repository. Comments, remarks, or any change request should be posted within 30 days after the meeting by using the issue tracker, if possible at least 2 weeks before the next PCC meeting in oder to address this issue during the following meeting. Otherwise the meeting minutes are considered as generally accepted.
 #### [Quality Assurance Plan](https://github.com/openETCS/governance/tree/master/QA%20Plan)
