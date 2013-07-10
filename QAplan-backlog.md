@@ -449,10 +449,14 @@ Project BackLog to complete the QA Plan
                 </p>
             </td>
             <td width="110" valign="top">
+                    3.2.1 To be discussed
+                    3.2.2 To be discussed
             </td>
             <td width="111" valign="top">
+                   deadline for to be defined
             </td>
             <td width="94" valign="top">
+                    Open
             </td>
             <td width="76" valign="top">
                 <p>
