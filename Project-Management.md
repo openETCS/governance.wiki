@@ -26,7 +26,7 @@ Results of the first meeting  have been documented in the backlog. Our plan on t
 * Publishing the first version covering high prio items in the openETCS community (end of July).
 * Afterwards, we need, according to progress in the work packages, also provide updated versions of the plan covering the progress in the openETCS process world.
 
-## Agenda for Friday Scrum Telcoh:
+## Agenda for Friday Scrum Telco:
 
 No special Agenda this week.
 We will be available for impediments.
