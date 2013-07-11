@@ -1,5 +1,5 @@
 # Weekly Activities (week 28 - July 12th, 2013)
-
+(you will find this document in our [workspace](https://github.com/openETCS/governance/wiki/Project-Management).
 ## Activities during last week
 
 #### Meetings
