@@ -5,7 +5,7 @@
 #### Meetings
 * Feedback from ITEA Review meeting is oustanding.
 * Next Review Meeting is scheduled for **June 12th 2014** in Munich, Völckerstrasse.
-* We prepare for a PCC on **August 8th 2013** (reasoning see program management section)
+* We prepare for a [PCC](http://www.google.com/calendar/event?action=VIEW&eid=XzZ0Mms4ZTFnOGdxamFjOWk2MTBqNmQxajhwMWoyY2hsNnQxNDJjcGc2MHFqaWMxcDY5MzJxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMCBhZG1pbkBvcGVuZXRjcy5vcmc) on **August 8th 2013** (reasoning see program management section)
 
 #### Project Management
 * [FPP](https://github.com/openETCS/management/blob/master/FPP/11025_openETCS_FPP_Annex_v302.pdf) version 3.0.2 has been delivered in the final version.
