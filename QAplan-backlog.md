@@ -1,5 +1,5 @@
 <p>
-    <strong><u>Project BackLog to complete the QA Plan</u></strong>
+    Project BackLog to complete the QA Plan
 </p>
 <p>
     <strong>Pendings tasks</strong>
