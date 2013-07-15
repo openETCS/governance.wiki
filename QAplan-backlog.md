@@ -1,65 +1,65 @@
-Project BackLog to complete the QA Plan
-
 <p>
-Pendings tasks
-<\p>
-
+    <strong><u>Project BackLog to complete the QA Plan</u></strong>
+</p>
+<p>
+    <strong>Pendings tasks</strong>
+</p>
 <table border="1" cellspacing="0" cellpadding="0" width="960">
     <tbody>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p align="center">
-                    ID
+                    <strong>ID</strong>
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p align="center">
-                    Chapter of the QAP
+                    <strong>Chapter of the QAP</strong>
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p align="center">
-                    Description
+                    <strong>Description</strong>
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p align="center">
-                    Responsible for implementation
+                    <strong>Responsible for implementation</strong>
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p align="center">
-                    Status of implementation
+                    <strong>Status of implementation</strong>
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p align="center">
-                    Deadline for Implementation
+                    <strong>Deadline for Implementation</strong>
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p align="center">
-                    Contributors/Reviewers
+                    <strong>Contributors/ Reviewers</strong>
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p align="center">
-                    Priority
+                    <strong>Priority</strong>
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     2
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     All
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Propose Technologies/tools to be used for:
                 </p>
@@ -75,335 +75,335 @@ Pendings tasks
                     </li>
                 </ul>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     SQS, IT
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     -
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     All
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     3
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 1.2
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Include the scope and goals of the project as agreed in the meeting in Paris
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     SQS
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     High
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     8
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 3.2
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Product Life-cycle
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     SQS
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     All
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     9
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapters 3.2.1 and 3.2.2
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     OpenETCS Software and Tool Chain life-cycle
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Jan Welte. Addressed 11/06/2013 Accepted
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     10
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapters 3.3
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     QA Management
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ¿?
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ToDo
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     -
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     12
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Annex A (to Chapter 4.1)
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Roles: Elaborate Required Competence Matrix (RCM) Open ETCS project Roles
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Bernd Hekele?? (to be discussed)
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ToDo
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     -
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     13
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Annex B (to Chapter 4.1)
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Roles: Elaborate Required Competence Matrix (RCM) Open ETCS project Roles
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Merlin Polkam. Addressed 11/06/2013
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     14
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Annexes C and D (to Chapters 4.2 and 4.3)
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Roles: Elaborate RCM Software and Tool Chain, according to CENELEC
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Jan Welte. Addressed 11/06/2013
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In progress (RCM Software done, Tool chain in progress)
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     16
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Annex E (to Chapter 5)
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Methods and Tools: Requirements &amp; Architecture
                 </p>
@@ -411,17 +411,17 @@ Pendings tasks
                     (Preliminary and Maintain)
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Marielle Petit-Doche. Addressed 11/06/2013 Accepted
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In Progress
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     21.06.2013 First Contributions
                 </p>
@@ -432,29 +432,29 @@ Pendings tasks
                     Update
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     17
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Annex E (to Chapter 5)
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Methods and Tools: Testing, Verification and Validation
                 </p>
@@ -462,35 +462,35 @@ Pendings tasks
                     (Preliminary and Maintain)
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Merlin Polkam. Addressed 11/06/2013
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     18
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Annex E (to Chapter 5)
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Methods and Tools: Safety, Maintainability
                 </p>
@@ -498,35 +498,35 @@ Pendings tasks
                     (Preliminary and Maintain)
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Jan Welte. Addressed 11/06/2013 Accepted
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     20
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 6.2 &amp; 6.3
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Documentation Structure (tool chain)
                 </p>
@@ -534,7 +534,7 @@ Pendings tasks
                     Quality Control and Monitoring
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     SQS, IT
                 </p>
@@ -542,17 +542,17 @@ Pendings tasks
                     Jan Welte
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     -
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
@@ -560,469 +560,469 @@ Pendings tasks
                     Jan Welte
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     21
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 7
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Documentation Control, including the Review Process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     SQS, IT
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     High
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     22
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 8.1
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Prepare Traceability Matrix. Identify traceability requirements.
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     23
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 8.2 and 8.5
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Prepare SCMP
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Jürgen Weiss
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In progress
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     High
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     25
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 8.4
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Prepare a grieving handling process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In progress
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     31.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     Open
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     High
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     26
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Chapter 9
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Supplier control
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     27
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     All, Chapter 1
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Abbreviations and Naming Conventions
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Bernd Hekele
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     28
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Procedures
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Code Review Process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     29
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Procedures
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Training Process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     30
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Procedure
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     How to make a dissemination
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     Stefan Rieger
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     31
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Template
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Competence Matrix Template
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     32
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Template
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Expert Database Template
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     33
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Guidelines
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Expert Selection Guidelines
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     ??
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
             </td>
         </tr>
         <tr>
-            <td width="62" valign="top">
+            <td width="44" valign="top">
                 <p>
                     34
                 </p>
             </td>
-            <td width="103" valign="top">
+            <td width="104" valign="top">
                 <p>
                     Procedure
                 </p>
             </td>
-            <td width="151" valign="top">
+            <td width="154" valign="top">
                 <p>
                     Nomenclature definition
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     SQS
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="130" valign="top">
                 <p>
                     In process
                 </p>
             </td>
-            <td width="128" valign="top">
+            <td width="131" valign="top">
                 <p>
                     12.07.2013
                 </p>
             </td>
-            <td width="182" valign="top">
+            <td width="185" valign="top">
                 <p>
                     All
                 </p>
             </td>
-            <td width="79" valign="top">
+            <td width="81" valign="top">
                 <p>
                     Medium
                 </p>
@@ -1030,42 +1030,41 @@ Pendings tasks
         </tr>
     </tbody>
 </table>
-
 <p>
-Done tasks
-<\p>
-
+    <strong>Done tasks</strong>
+    <strong></strong>
+</p>
 <table border="1" cellspacing="0" cellpadding="0" width="748">
     <tbody>
         <tr>
             <td width="43" valign="top">
                 <p align="center">
-                    ID
+                    <strong>ID</strong>
                 </p>
             </td>
             <td width="104" valign="top">
                 <p align="center">
-                    Chapter of the QAP
+                    <strong>Chapter of the QAP</strong>
                 </p>
             </td>
             <td width="154" valign="top">
                 <p align="center">
-                    Description
+                    <strong>Description</strong>
                 </p>
             </td>
             <td width="130" valign="top">
                 <p align="center">
-                    Responsible for implementation
+                    <strong>Responsible for implementation</strong>
                 </p>
             </td>
             <td width="131" valign="top">
                 <p align="center">
-                    Deadline for Implementation
+                    <strong>Deadline for Implementation</strong>
                 </p>
             </td>
             <td width="185" valign="top">
                 <p align="center">
-                    Contributors/Reviewers
+                    <strong>Contributors/Reviewers</strong>
                 </p>
             </td>
         </tr>
@@ -1457,38 +1456,38 @@ Done tasks
         </tr>
     </tbody>
 </table>
-
 <p>
-    QA Plan Deliveries
+    <strong>QA Plan Deliveries</strong>
+    <strong></strong>
 </p>
-<table border="1" cellspacing="0" cellpadding="0" width="810">
+<table border="1" cellspacing="0" cellpadding="0" width="920">
     <tbody>
         <tr>
-            <th width="34" valign="top">
+            <td width="34" valign="top">
                 <p align="center">
-                    Nr
+                    <strong>Nr</strong>
                 </p>
-            </th>
-            <th width="138" valign="top">
+            </td>
+            <td width="138" valign="top">
                 <p align="center">
-                    Date
+                    <strong>Date</strong>
                 </p>
-            </th>
-            <th width="203" valign="top">
-                <p>
-                    Back log IDs Implemented
-                </p>
-            </th>
-            <th width="209" valign="top">
+            </td>
+            <td width="203" valign="top">
                 <p align="center">
-                    Responsible
+                    <strong>Back log IDs Implemented</strong>
                 </p>
-            </th>
-            <th width="227" valign="top">
+            </td>
+            <td width="209" valign="top">
                 <p align="center">
-                    Contributors/Reviewerws
+                    <strong>Responsible</strong>
                 </p>
-            </th>
+            </td>
+            <td width="227" valign="top">
+                <p align="center">
+                    <strong>Contributors/Reviewerws</strong>
+                </p>
+            </td>
         </tr>
         <tr>
             <td width="34" valign="top">
@@ -1503,7 +1502,7 @@ Done tasks
             </td>
             <td width="203" valign="top">
                 <p>
-                    4, 5, 6, 10, 13 y 14
+                    4, 5, 6, 11, 15 y 16
                 </p>
             </td>
             <td width="209" valign="top">
@@ -1530,7 +1529,7 @@ Done tasks
             </td>
             <td width="203" valign="top">
                 <p>
-                    7, 18, 19 y 22
+                    7, 19 y 24
                 </p>
             </td>
             <td width="209" valign="top">
@@ -1544,7 +1543,7 @@ Done tasks
                 </p>
             </td>
         </tr>
-<tr>
+        <tr>
             <td width="34" valign="top">
                 <p>
                     3
@@ -1552,18 +1551,18 @@ Done tasks
             </td>
             <td width="138" valign="top">
                 <p>
-                    21.06.2013
+                    31.07.2013
                 </p>
             </td>
             <td width="203" valign="top">
                 <p>
-                    15
+                    16
                 </p>
             </td>
             <td width="209" valign="top">
                 <p>
                     Marielle Petit-Doche; SQS, IT
-                </p> 
+                </p>
             </td>
             <td width="227" valign="top">
                 <p>
@@ -1571,5 +1570,32 @@ Done tasks
                 </p>
             </td>
         </tr>
+        <tr>
+            <td width="34" valign="top">
+                <p>
+                    4
+                </p>
+            </td>
+            <td width="138" valign="top">
+                <p>
+                    31.07.2013
+                </p>
+            </td>
+            <td width="203" valign="top">
+                <p>
+                    3, 21, 23, 25
+                </p>
+            </td>
+            <td width="209" valign="top">
+                <p>
+                    SQS, IT, Bernd Hekele, Jürgen Weiss
+                </p>
+            </td>
+            <td width="227" valign="top">
+            </td>
+        </tr>
     </tbody>
 </table>
+<p>
+    <strong></strong>
+</p>
