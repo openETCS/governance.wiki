@@ -310,22 +310,42 @@
                 </p>
             </td>
         </tr>
-        <tr>
+       <tr>
             <td width="36" valign="top">
             </td>
             <td width="73" valign="top">
+                <p>
+                   Planned Review Template
+                </p>
             </td>
             <td width="53" valign="top">
+                <p>
+                    0.1.0
+                </p>
             </td>
             <td width="63" valign="top">
+                <p>
+                    Ainhoa Gracia
+                </p>
             </td>
             <td width="132" valign="top">
             </td>
             <td width="66" valign="top">
+                <p>
+                    Under review
+                </p>
             </td>
             <td width="95" valign="top">
+                <p>
+                    16/07/2013
+                </p>
             </td>
             <td width="430" valign="top">
+ <p>
+                    <a href="https://github.com/openETCS/governance/tree/master/Templates">
+                        ReviewPlanTemplate
+                    </a>
+                </p>
             </td>
         </tr>
     </tbody>
