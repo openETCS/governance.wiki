@@ -1,4 +1,30 @@
 You will find this information in our [workspace](https://github.com/openETCS/governance/wiki/Project-Management).
+
+# Weekly Activities (week 29 - July 19th, 2013)
+## Activities during last week
+#### Meetings
+* We want to share the feedback we received from ITEA in the Debriefing meeting (Friday, 11:30, scrum goto-meetings). Actions are already prepared in the [issue tracker](https://github.com/openETCS/management/issues?labels=ITEA2&page=1&state=open). 
+* We still see need for a [PCC](http://www.google.com/calendar/event?action=VIEW&eid=XzZ0Mms4ZTFnOGdxamFjOWk2MTBqNmQxajhwMWoyY2hsNnQxNDJjcGc2MHFqaWMxcDY5MzJxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMCBhZG1pbkBvcGVuZXRjcy5vcmc) on **August 8th 2013** (reasoning see program management section)
+* The doodle for "Very Long Term Software Support with Polarsys (Airbus)" strongly indicates a meeting on August 22nd. 
+We can discuss this in the PMB.
+
+#### Project Management
+* We have received the first comment regarding PCA. It is visible as an [issue](https://github.com/openETCS/management/issues/58) in management. 
+* As soon as the review period will be ended a version of the PCA with proposed changes will be distributed.
+
+#### Reporting 
+Reporting to the local funding authority in Germany is due on August 15th. The German cluster participants are infomed about the procedure. Reports are sent directly to DLR. 
+
+#### Quality Assurance
+We collected a couple of contributions during the week. The QA backlog has been updated accordingly. If you want to have a look into the plan take care you use the right [branch](https://github.com/openETCS/governance/tree/RC_QAPlan_0.9.5.4).
+
+* [QA-plan backlog](https://github.com/openETCS/governance/wiki/QAplan-backlog). 
+* [telco](http://www.google.com/calendar/event?action=VIEW&eid=XzY1MTRjYzIzNmwzNDhncGs4cDFqNmRwbDc1MWoyY2hsNnQxM2lncGc2MHBqaWUxbjhwMjJxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMCBhZG1pbkBvcGVuZXRjcy5vcmc) on quality assurance
+
+## Agenda for Friday Scrum Telco:
+
+* Standard scrum agenda
+
 # Weekly Activities (week 28 - July 12th, 2013)
 ## Activities during last week
 
