@@ -3,7 +3,8 @@ You will find this information in our [workspace](https://github.com/openETCS/go
 # Weekly Activities (week 29 - July 19th, 2013)
 ## Activities during last week
 #### Meetings
-* We want to share the feedback we received from ITEA in the Debriefing meeting (Friday, 11:30, scrum goto-meetings). Actions are already prepared in the [issue tracker](https://github.com/openETCS/management/issues?labels=ITEA2&page=1&state=open). 
+* We want to share the feedback we received from ITEA in the **Debriefing meeting** (Friday, 11:30, scrum goto-meetings). Actions are already prepared in the [issue tracker](https://github.com/openETCS/management/issues?labels=ITEA2&page=1&state=open). 
+* Since the Debriefing takes the slot of the PMB, the PMB is scheduled for 14:00 (this week only).
 * We still see need for a [PCC](http://www.google.com/calendar/event?action=VIEW&eid=XzZ0Mms4ZTFnOGdxamFjOWk2MTBqNmQxajhwMWoyY2hsNnQxNDJjcGc2MHFqaWMxcDY5MzJxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMCBhZG1pbkBvcGVuZXRjcy5vcmc) on **August 8th 2013** (reasoning see program management section)
 * The doodle for "Very Long Term Software Support with Polarsys (Airbus)" strongly indicates a meeting on August 22nd. 
 We can discuss this in the PMB.
