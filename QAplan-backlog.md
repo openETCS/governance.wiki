@@ -143,48 +143,6 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    8
-                </p>
-            </td>
-            <td width="104" valign="top">
-                <p>
-                    Chapter 3.2
-                </p>
-            </td>
-            <td width="154" valign="top">
-                <p>
-                    Product Life-cycle
-                </p>
-            </td>
-            <td width="130" valign="top">
-                <p>
-                    SQS
-                </p>
-            </td>
-            <td width="130" valign="top">
-                <p>
-                    In process
-                </p>
-            </td>
-            <td width="131" valign="top">
-                <p>
-                    31.07.2013
-                </p>
-            </td>
-            <td width="185" valign="top">
-                <p>
-                    All
-                </p>
-            </td>
-            <td width="81" valign="top">
-                <p>
-                    Medium
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="44" valign="top">
-                <p>
                     9
                 </p>
             </td>
@@ -1276,12 +1234,12 @@
             </td>
             <td width="104" valign="top">
                 <p>
-                    Chapter 3.1
+                    Chapter 3.1 and 3.2
                 </p>
             </td>
             <td width="154" valign="top">
                 <p>
-                    Project Life-cycle
+                    Project and Product Life-cycle
                 </p>
             </td>
             <td width="130" valign="top">
