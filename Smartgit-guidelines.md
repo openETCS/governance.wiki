@@ -21,32 +21,33 @@ The new branch shall be created remotely (directly on github) by the Product Own
 
 Follow these steps to create a new branch and link it to the remote branch: 
 
-1. Click on ‘Branch –> Add Branch’.
+1.Click on ‘Branch –> Add Branch’.
   
 ![Add branch](https://github.com/openETCS/governance/wiki/images/Smartgit/2.jpg)
 
-2. Enter a new branch name. It is highly recommended to use the same name the remote branch has in order to avoid confusion.
+2.Enter a new branch name. It is highly recommended to use the same name the remote branch has in order to avoid confusion.
 
 ![Introduce the name of the new branch](https://github.com/openETCS/governance/wiki/images/Smartgit/3.jpg)
 
-3. Click the button ‘Add branch’.
+3.Click the button ‘Add branch’.
 
 !['Add branch' button](https://github.com/openETCS/governance/wiki/images/Smartgit/4.jpg)
 
-4. You have now two branches called ‘RC_QAPlan_.9.5.4’; the remote github branch and one called with the same name at your PC.
+4.You have now two branches called ‘RC_QAPlan_.9.5.4’; the remote github branch and one called with the same name at your PC.
 
 ![New branch appears](https://github.com/openETCS/governance/wiki/images/Smartgit/5.jpg)
 
-5. However the branches are not linked yet. You need to inform Smartgit to what remote branch you want to link the new local branch. To do this, selected the branch you have just created locally and in the contextual menu select ‘Set tracked branch’. A new dialog appears and there you should select the remote branch you want be linked to.
+5.However the branches are not linked yet. You need to inform Smartgit to what remote branch you want to link the new local branch. To do this, selected the branch you have just created locally and in the contextual menu select ‘Set tracked branch’. A new dialog appears and there you should select the remote branch you want be linked to.
 
 ![Indicate the remote branch you want to be linked to](https://github.com/openETCS/governance/wiki/images/Smartgit/6.jpg)
 
-6. From this moment on, you can see that the local branch ‘RC_QAPlan_0.9.5.4’ is linked to the remote one thanks to the label ‘origin’ that has just appeared. Maybe you can see some numbers on red and green: 
+6.From this moment on, you can see that the local branch ‘RC_QAPlan_0.9.5.4’ is linked to the remote one thanks to the label ‘origin’ that has just appeared. Maybe you can see some numbers on red and green: 
 a. The _green numbers_ indicate there are some changes available in that branch that have been not download in the local repository you have. If you click on the ‘Pull’ button the local repository is updated for the selected branch and the green numbers disappear.  
 b. The _red numbers_: you have pushable commits in that local branch that have been not included in the remote repository. You can perform a synchronization or a push and then the numbers disappear.
 In the image the master branch has been updated and the green numbers have disappeared.
 
 ![Local branch linked to the remote one](https://github.com/openETCS/governance/wiki/images/Smartgit/7.jpg)
 
-7. Now the ‘RC_QAplan_0.9.5.4’ branch is ready to use. As you are by default in the master branch you shall switch the branch to put this local branch as the working branch.  To do this, select in the context menu of the new branch the ‘Switch branch’ option and confirm the operation.
+7.Now the ‘RC_QAplan_0.9.5.4’ branch is ready to use. As you are by default in the master branch you shall switch the branch to put this local branch as the working branch.  To do this, select in the context menu of the new branch the ‘Switch branch’ option and confirm the operation.
+
 ![Switch to the local branch](https://github.com/openETCS/governance/wiki/images/Smartgit/8.jpg)
