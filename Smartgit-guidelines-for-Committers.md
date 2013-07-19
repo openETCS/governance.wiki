@@ -81,7 +81,7 @@ When there add a modification, in the ‘Changes’ tab you can see the previous
 
 ![Modified document](https://github.com/openETCS/governance/wiki/images/Smartgit/11.jpg)
 
-2. Press the **Commit button** and give a brief description about the contributions you have made.
+2.Press the **Commit button** and give a brief description about the contributions you have made.
 
 ![Modified document](https://github.com/openETCS/governance/wiki/images/Smartgit/12.jpg)
 
