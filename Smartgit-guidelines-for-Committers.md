@@ -85,4 +85,6 @@ When there add a modification, in the ‘Changes’ tab you can see the previous
 
 ![Modified document](https://github.com/openETCS/governance/wiki/images/Smartgit/12.jpg)
 
-3.Press the **Push button**. As you have the RC_QAPlan_0.9.5.4 branch selected, the changes made shall be included in that remote branch in github
+3.Press the **Push button**. As you have the RC_QAPlan_0.9.5.4 branch selected, the changes made shall be included in that remote branch in github.
+
+![Modified document](https://github.com/openETCS/governance/wiki/images/Smartgit/13.jpg)
