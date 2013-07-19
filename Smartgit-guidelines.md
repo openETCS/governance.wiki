@@ -54,3 +54,5 @@ In the image the master branch has been updated and the green numbers have disap
 7.Now the ‘RC_QAplan_0.9.5.4’ branch is ready to use. As you are by default in the master branch you shall switch the branch to put this local branch as the working branch.  To do this, select in the context menu of the new branch the **Switch branch** option and confirm the operation.
 
 ![Switch to the local branch](https://github.com/openETCS/governance/wiki/images/Smartgit/8.jpg)
+
+![Working branch](https://github.com/openETCS/governance/wiki/images/Smartgit/9.jpg)
