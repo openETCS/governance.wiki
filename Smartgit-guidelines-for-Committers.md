@@ -56,3 +56,33 @@ In the image the master branch has been updated and the green numbers have disap
 ![Switch to the local branch](https://github.com/openETCS/governance/wiki/images/Smartgit/8.jpg)
 
 ![Working branch](https://github.com/openETCS/governance/wiki/images/Smartgit/9.jpg)
+
+Be aware of whenever you perform a Branch switch, the corresponding local repository be automatically updated; so the versions of the documents you have when the selected branch is the ‘master branch’ may differ from the versions you see when you are in another branch. 
+
+### Adding contributions to a local branch
+
+Be sure you have switched to the desired working branch before adding contributions to a file/document or the update shall be done incorrectly. 
+
+It is highly recommended to maintain a copy of your working documents in another local directory, so the switching operation does not interfere in your daily work and no conflicts appear when commiting due to you have an older version of the document.
+
+Once you have all the changes and contributions you want to include in a document in a copy of that document in a separated directory, then do the following to upload then to the github repository.
+
+1.Press the **Pull button** and assess whether there is an update of the document or not.
+
+![Pull operation](https://github.com/openETCS/governance/wiki/images/Smartgit/10.jpg)
+
+a. _No updates_: copy directly the document you have been working on into the appropriate repository you have cloned locally.
+
+b. _Updates made after the last pull_: this happens when someone has included several changes after you have taken the document to start working with; open the document you have just updated in the cloned repository and copy your contributions there, section by section, from the document you have been working on. Doing this you avoid conflicts, overwriting sections modified by other committers and update refusals because you have been working an older version than the one available in the remote repository.
+
+When you perform a change, the document is highlighted in red in the Smartgit tool, so you know it has been modified. Something similar happens when you create a new file/document, being that document marked in blue, or delete an item, appearing a mark of discontinuity. 
+
+When there add a modification, in the ‘Changes’ tab you can see the previous version on the left and the modified version on the right with the differences highlighted (this file comparison only works when you are working with a .tex file or code file, not a pdf for example).
+
+![Modified document](https://github.com/openETCS/governance/wiki/images/Smartgit/11.jpg)
+
+2. Press the **Commit button** and give a brief description about the contributions you have made.
+
+![Modified document](https://github.com/openETCS/governance/wiki/images/Smartgit/12.jpg)
+
+3.Press the **Push button**.
