@@ -64,10 +64,10 @@
                     Propose Technologies/tools to be used for:
                 </p>
                 <p>
-                    · - Change/Problem Management process
+                    - Change/Problem Management process
                 </p>
                 <p>
-                    · - Configuration Management process
+                    - Configuration Management process
                 </p>
                 <ul>
                     <li>
@@ -200,7 +200,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ¿?
+                    SQS
                 </p>
             </td>
             <td width="130" valign="top">
@@ -242,7 +242,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    Bernd Hekele?? (to be discussed)
+                    Bernd Hekele
                 </p>
             </td>
             <td width="130" valign="top">
@@ -581,7 +581,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ??
+                    SQS, ??
                 </p>
             </td>
             <td width="130" valign="top">
@@ -698,7 +698,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ??
+                    SQS, ??
                 </p>
             </td>
             <td width="130" valign="top">
@@ -797,7 +797,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ??
+                    SQS
                 </p>
             </td>
             <td width="130" valign="top">
@@ -929,7 +929,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ??
+                    SQS
                 </p>
             </td>
             <td width="130" valign="top">
