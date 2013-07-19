@@ -69,11 +69,9 @@
                 <p>
                     - Configuration Management process
                 </p>
-                <ul>
-                    <li>
+                <p>
                         - Implement Traceability Matrix
-                    </li>
-                </ul>
+               </p>
             </td>
             <td width="130" valign="top">
                 <p>
