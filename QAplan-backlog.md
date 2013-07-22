@@ -579,7 +579,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    SQS, ??
+                    First draft (SQS), ??
                 </p>
             </td>
             <td width="130" valign="top">
@@ -696,10 +696,13 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    SQS, ??
+                    First draft (SQS), ??
                 </p>
             </td>
             <td width="130" valign="top">
+                <p>
+                    In progress
+                </p>
             </td>
             <td width="131" valign="top">
             </td>
