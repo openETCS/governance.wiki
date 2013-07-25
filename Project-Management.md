@@ -1,4 +1,35 @@
-You will find this information in our [workspace](https://github.com/openETCS/governance/wiki/Project-Management).
+You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+
+# Weekly Activities (week 30 - July 26th, 2013)
+## Activities during last week
+#### Meetings
+
+* **Debriefing meeting**:  We want to here the opinion of our mentor at ITEA. Therefore, we re-scheduled the meeting a second time. New date: August 2nd.  (Friday, 11:30, scrum goto-meetings). Actions are already prepared in the [issue tracker](https://github.com/openETCS/management/issues?labels=ITEA2&page=1&state=open). 
+* We still see need for a [PCC](http://www.google.com/calendar/event?action=VIEW&eid=XzZ0Mms4ZTFnOGdxamFjOWk2MTBqNmQxajhwMWoyY2hsNnQxNDJjcGc2MHFqaWMxcDY5MzJxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMCBhZG1pbkBvcGVuZXRjcy5vcmc) on **August 8th 2013** (reasoning see program management section)
+* We are now looking for a location for the meeting on Polarsys (The doodle for "Very Long Term Software Support with Polarsys (Airbus)". Please, make your vote.
+
+#### Project Management
+* No addional cmments for PCA received. In [total]((https://github.com/openETCS/management/issues/58)): one comment open in management.
+* No comments received for FPP. Old comments have been closed meanwhile.
+
+#### Reporting 
+* Reporting to the local funding authority in Germany is due on August 15th. The German cluster participants are infomed about the procedure. Reports are sent directly to DLR. 
+* Itea progress report for first half 2013 is due September 11th.
+
+#### Quality Assurance
+No meeting on quality this week.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+
+* Open issue related to tool selection and [D7.1](https://github.com/openETCS/model-evaluation/issues/21).
+* Location for PolarSys Meeting: [doodle](http://www.doodle.com/fiecgpf8uq28si2t)
+* Standard scrum agenda
+
+#### WP1 Scrum Agenda
+
+* Standard scrum agenda (if needed)
 
 # Weekly Activities (week 29 - July 19th, 2013)
 ## Activities during last week
