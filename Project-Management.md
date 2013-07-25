@@ -9,7 +9,7 @@ You will find this information in our workspace: https://github.com/openETCS/gov
 * We are now looking for a location for the meeting on Polarsys (The doodle for "Very Long Term Software Support with Polarsys (Airbus)". Please, make your vote.
 
 #### Project Management
-* No addional cmments for PCA received. In [total]((https://github.com/openETCS/management/issues/58)): one comment open in management.
+* No addional comments for PCA received. In [total](https://github.com/openETCS/management/issues/58): one comment open in management. How to proceed?
 * No comments received for FPP. Old comments have been closed meanwhile.
 
 #### Reporting 
