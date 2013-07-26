@@ -673,10 +673,46 @@
                 </p>
             </td>
         </tr>
-        <tr>
+ <tr>
             <td width="44" valign="top">
                 <p>
                     27
+                </p>
+            </td>
+            <td width="104" valign="top">
+                <p>
+                    Chapter 10
+                </p>
+            </td>
+            <td width="154" valign="top">
+                <p>
+                    Publishing guidelines
+                </p>
+            </td>
+            <td width="130" valign="top">
+                <p>
+                    Stefan Rieger
+                </p>
+            </td>
+            <td width="130" valign="top">
+                <p>
+                    In progress
+                </p>
+            </td>
+            <td width="131" valign="top">
+            </td>
+            <td width="185" valign="top">
+            </td>
+            <td width="81" valign="top">
+                <p>
+                    Medium
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="44" valign="top">
+                <p>
+                    28
                 </p>
             </td>
             <td width="104" valign="top">
@@ -709,7 +745,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    28
+                    29
                 </p>
             </td>
             <td width="104" valign="top">
@@ -742,7 +778,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    29
+                    30
                 </p>
             </td>
             <td width="104" valign="top">
@@ -775,7 +811,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    30
+                    31
                 </p>
             </td>
             <td width="104" valign="top">
@@ -808,7 +844,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    31
+                    32
                 </p>
             </td>
             <td width="104" valign="top">
@@ -841,7 +877,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    32
+                    33
                 </p>
             </td>
             <td width="104" valign="top">
@@ -874,7 +910,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    33
+                    34
                 </p>
             </td>
             <td width="104" valign="top">
@@ -907,7 +943,7 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    34
+                    35
                 </p>
             </td>
             <td width="104" valign="top">
