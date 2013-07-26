@@ -21,4 +21,6 @@ Guidance on how to create a wiki page to list all the available documents of a r
 The List of documents of the governance repository is in the  [Governance list of documents](https://github.com/openETCS/governance/wiki/Lists-of-documents) wiki page.
 #### [Smartgit guidelines for Committers](https://github.com/openETCS/governance/wiki/Smartgit-guidelines-for-Committers) 
 Guidance on how to manage and create local branches and adding contributions to a file/document contained in a specific branch using the Smartgit tool. 
+#### [Nomenclature guidelines](https://github.com/openETCS/governance/wiki/Nomenclature-Guideline) 
+Guidance on how to create the configuration items naming.
 #### KRH
