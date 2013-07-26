@@ -277,7 +277,7 @@
             </td>
             <td width="154" valign="top">
                 <p>
-                    Roles: Elaborate Required Competence Matrix (RCM) Open ETCS project Roles
+                    Roles: Elaborate Required SCRUM Roles and Competence Matrix (RCM) 
                 </p>
             </td>
             <td width="130" valign="top">
@@ -639,48 +639,6 @@
         <tr>
             <td width="44" valign="top">
                 <p>
-                    25
-                </p>
-            </td>
-            <td width="104" valign="top">
-                <p>
-                    Chapter 8.4
-                </p>
-            </td>
-            <td width="154" valign="top">
-                <p>
-                    Prepare a grieving handling process
-                </p>
-            </td>
-            <td width="130" valign="top">
-                <p>
-                    Bernd Hekele
-                </p>
-            </td>
-            <td width="130" valign="top">
-                <p>
-                    In progress
-                </p>
-            </td>
-            <td width="131" valign="top">
-                <p>
-                    31.07.2013
-                </p>
-            </td>
-            <td width="185" valign="top">
-                <p>
-                    Open
-                </p>
-            </td>
-            <td width="81" valign="top">
-                <p>
-                    High
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="44" valign="top">
-                <p>
                     26
                 </p>
             </td>
@@ -701,6 +659,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
+                    First draft done. 
                     In progress
                 </p>
             </td>
@@ -1412,6 +1371,38 @@
                     Bernd Hekele
                 </p>
             </td>
+        </tr>
+ <tr>
+            <td width="44" valign="top">
+                <p>
+                    25
+                </p>
+            </td>
+            <td width="104" valign="top">
+                <p>
+                    Chapter 8.4
+                </p>
+            </td>
+            <td width="154" valign="top">
+                <p>
+                    Prepare a grieving handling process
+                </p>
+            </td>
+            <td width="130" valign="top">
+                <p>
+                    Bernd Hekele
+                </p>
+            </td>            
+            <td width="131" valign="top">
+                <p>
+                    18.07.2013
+                </p>
+            </td>
+            <td width="185" valign="top">
+                <p>
+                    
+                </p>
+            </td>          
         </tr>
     </tbody>
 </table>
