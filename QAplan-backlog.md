@@ -654,13 +654,13 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    First draft (SQS), ??
+                    First draft (SQS, IT), ??
                 </p>
             </td>
             <td width="130" valign="top">
                 <p>
                     First draft done. 
-                    In progress
+                    (to be discussed)
                 </p>
             </td>
             <td width="131" valign="top">
@@ -958,12 +958,12 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    SQS
+                    SQS, IT
                 </p>
             </td>
             <td width="130" valign="top">
                 <p>
-                    In process
+                    First version done (to be discussed)
                 </p>
             </td>
             <td width="131" valign="top">
