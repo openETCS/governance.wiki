@@ -664,6 +664,9 @@
                 </p>
             </td>
             <td width="131" valign="top">
+                <p>
+                    22.07.2013
+                </p>
             </td>
             <td width="185" valign="top">
             </td>
@@ -727,12 +730,15 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    Bernd Hekele
+                    Bernd Hekele, Jan Welte
                 </p>
             </td>
             <td width="130" valign="top">
             </td>
             <td width="131" valign="top">
+                <p>
+                    08.08.2013
+                </p>
             </td>
             <td width="185" valign="top">
             </td>
@@ -760,7 +766,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ??
+                    Bernd Hekele
                 </p>
             </td>
             <td width="130" valign="top">
@@ -859,7 +865,7 @@
             </td>
             <td width="130" valign="top">
                 <p>
-                    ??
+                    Jan Welte
                 </p>
             </td>
             <td width="130" valign="top">
