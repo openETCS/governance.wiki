@@ -1,4 +1,35 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 31 - August 2nd, 2013)
+## Activities during last week
+#### Meetings
+
+* **Debriefing meeting**:  We met Rudolf Haggenmüller (chaiman of the ITEA board) in Munich and received feedback in a open discussion. We plan to share this information with you. New date: August 2nd.  (Friday, 11:30, scrum goto-meetings). Actions are already prepared in the [issue tracker](https://github.com/openETCS/management/issues?labels=ITEA2&page=1&state=open). 
+* Next [PCC](http://www.google.com/calendar/event?action=VIEW&eid=XzZ0Mms4ZTFnOGdxamFjOWk2MTBqNmQxajhwMWoyY2hsNnQxNDJjcGc2MHFqaWMxcDY5MzJxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMCBhZG1pbkBvcGVuZXRjcy5vcmc) on **August 6th 2013** (reasoning see program management section)
+* We propose to meet in Munich for the meeting on Polarsys (The doodle for "Very Long Term Software Support with Polarsys (Airbus)".
+* We want to make use of the fact we have some Eclipse gurus on site to invite for a special training (How-to-work-with-Eclipse).
+
+#### Project Management
+* The new version of PCA 2.0.2a has been distributed. We plan to vote on this change in the PCC. The document resulting from PCC is planned to be the document to be signed.
+
+#### Reporting 
+* Reporting to the local funding authority in Germany is due on August 15th. The German cluster participants are infomed about the procedure. Partners are asked to send reports directly to DLR. 
+* Itea progress report for first half 2013 is due September 11th. Partner shave been informed in the meanwhile and are asked for contributions.
+
+#### Quality Assurance
+Follow-up took place. The result is visible [here](https://github.com/openETCS/governance/wiki/QAplan-backlog).
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+
+* openETCS Quality Manager
+* KRH meeting at Esteral
+* Repositories for Modelling tasks
+* Standard scrum agenda
+
+#### WP1 Scrum Agenda
+
+* we need this slot for our Debriefing Meeting
 
 # Weekly Activities (week 30 - July 26th, 2013)
 ## Activities during last week
