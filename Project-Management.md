@@ -1,4 +1,32 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 32 - August 9nd, 2013)
+## Activities during last week
+#### Meetings
+
+* Project Co-Operation Meeting took place. Main result: get the PCA out for signature.
+* Klaus-Rüdiger is presenting at the DLR Verkehrskolloquium in Braunschweig.
+* We had the first two strategy meetings - in Munich and in Braunschweig - to elaborate on the change.
+
+#### Project Management
+* PCA version 2.0.3 has been accepted by PCC and will be distributed for signature.
+
+#### Reporting 
+* Reporting to the local funding authority in Germany is due on August 15th. The German cluster participants are infomed about the procedure. Partners are asked to send reports directly to DLR. 
+* Itea progress report for first half 2013 is due September 11th. Partner have been informed in the meanwhile and are asked for contributions.
+
+#### Quality Assurance
+No Activities this week due to holiday.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+* Strategy Workshop results
+* Standard scrum agenda
+
+#### WP1 Scrum Agenda
+
+* no meeting unless requested during one of the other Scrum events.
+
 # Weekly Activities (week 31 - August 2nd, 2013)
 ## Activities during last week
 #### Meetings
