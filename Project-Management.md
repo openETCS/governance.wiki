@@ -1,4 +1,32 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 33 - August 16th, 2013)
+## Activities during last week
+#### Meetings
+
+* Project Meeting with Stan Pinte (ERTMS Solutions), Michael Jastram (FormalMind), Baseliyos Jacob, Klaus-Rüdiger Hase (both DB) in order to evaluate future dvelopment and potential utilization with ERTMS Formal Specs (EFS). Results: 2 people from DB will join ERTMSSolutions' EFS training in Brussels for at least 2 weeks (or longer) and start working formalizing SRS in a joint group with ERTMSSolultions.
+* OpenETCS project experiance was exchanged between ATOC and DB. ATOC was represented by Phil Berrett, who succeeded Tony Crabtree, after Tony has retired.
+
+#### Project Management
+* The international PCA version 2.0.3 is expected to be signed by the end of of September. According to the PCA a Project Cooperation Committee (PCC) Meeting has to be called in within 30 days after signature. Therefore it is intended to have this PCC Meeting taking place in October and trying to combine it with one of the technical meetings. A doodle poll will be set up:
+http://www.doodle.com/48uzb3h6sfn6u6br
+
+#### Reporting 
+* __REMINDER:__ Itea progress report for first half 2013 is due September 11th. Partner have been informed in the meanwhile and are asked for contributions.
+
+#### Quality Assurance
+* QA final review meeting  (for first release) should take place not later than October/early November, so that a valid QA plan is in place when major modeling activities are started. A doodle poll has been set up for the QA review meeting: http://www.doodle.com/sb6ukwincqit2rut
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+* Results of above mentioned meetings and further outlook on next weeks meetings.
+* Standard scrum agenda
+
+#### WP1 Scrum Agenda
+
+* no meeting unless requested during one of the other Scrum events.
+
+
 # Weekly Activities (week 32 - August 9nd, 2013)
 ## Activities during last week
 #### Meetings
