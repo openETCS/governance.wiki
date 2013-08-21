@@ -1,6 +1,6 @@
 Project BackLog to complete the QA Plan
 
-Pendings tasks
+#### Pendings tasks
 
 | ID | Chapter of the QAP | Description | Responsible for implementation | Status of implementation |  Deadline for Implementation |  Contributors/ Reviewers | Priority |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | 
@@ -29,7 +29,7 @@ Pendings tasks
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
 | 35 | Procedure | Nomenclature definition | SQS, IT | First version done (to be discussed) | 12.07.2013 | All | Medium |
 
-Done tasks
+#### Done tasks
 
 | ID | Chapter of the QAP | Description | Responsible for implementation | Deadline for Implementation |  Contributors/ Reviewers | 
 | ---- | ---- | ---- | ---- | ---- | ---- | 
@@ -47,7 +47,7 @@ Done tasks
 | 24 | Chapter 8.3 | Fault Management Process: review, complete and prepare. | SQS, IT | 19.06.2013 |Bernd Hekele | 
 | 25 | Chapter 8.4 | Prepare a grieving handling process | Bernd Hekele | 18.07.2013 | |  
              
-QA Plan Deliveries
+#### QA Plan Deliveries
 
 | Nr | Date | Back log IDs Implemented | Responsible | Contributors/Reviewers | 
 | ---- | ---- | ---- | ---- | ---- | 
