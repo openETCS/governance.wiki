@@ -1,4 +1,66 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 34 - August 23rd, 2013)
+## Activities during last week
+#### Meetings
+
+* "How to work with Eclipse workshop" took place at Munich premises. The meeting was modarated by Ralph Mueller and Gael Blondelle from ECLIPSE. Presentations and discussions focused on partners, value chain, ways to co-operate and other topics. The presentations will be made available on git-hub.
+
+* "Very Long Term Software Support with Polarsys (Airbus)" gave an insight on Polarsys project and the way Airbus industry is using this open source project. The topic was presented by Pierre Gaufillet (AIRBUS).  Analogies between openETCS and Airbus use cases were discussed. Presentations are planned to be published on git-hub.
+
+#### Project Management
+* The first signed copies (5 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+
+#### Reporting 
+* __REMINDER:__ Itea progress report for first half 2013 is due September 11th. Partner have been informed in the meanwhile and are asked for contributions.
+
+A number of contributions have been delivered in the recent week. A follow up will start 1st of September.
+
+#### Quality Assurance
+* Quality meeting took place, backlog has been updated according to the current state.
+* QA final review meeting  (for first release) should take place not later than October/early November, so that a valid QA plan is in place when major modeling activities are started. A doodle poll has been set up for the QA review meeting: http://www.doodle.com/sb6ukwincqit2rut
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+
+1.)  Report on Eclipse/Polarsys Meetings on Wednesday & Thursday this week
+
+ a) Eclipse/SysML Selection reconfirmed
+
+ b) Learning from TOPCASED & Polarsys  ==> AIRBUS' tools strategy
+
+ c) Long term strategy, recommendations from AIRBUS/POLARSYS
+
+ ==> need to include POLARSYS elements into evaluation
+
+ ==> What about coordinating our WP7 activities with POLARSYS?
+
+2.) SSRS contributions are low (review team not active) ==> after 3 sprints we will estimate the most likely completion time for the SSRS
+
+3.) Info from ESTEREL concerning usage and cost of SCADE (cost, licensing, etcs.)<CR>
+
+3.) Modeling/Tooling strategy meeting need to be prepared and called for in October
+
+a) Preparation Meetings
+
+b) Defining a concept, based on knowledge today to get Modeling group start working asap.
+
+c) Feed back via Questionnaire from all parties who will commit contributions to WP3 and/or WP7 (who will commit what resources on what activity, acceptance of SCADE, e.g.)
+
+ ==> Decision need to be authorized by PCC meeting
+
+4.) QA Plan f2f Review  Meeting in the week of Sept. 23rd ( e.g. at 26.09.) in BilBao (SQS Facility) ?!
+
+5.) Next PCC meeting ==> doodle
+
+6.) Next Advisory board meeting ==> doodle
+
+7.) Feed back on
+
+#### WP1 Scrum Agenda
+
+* no meeting unless requested during one of the other Scrum events.
+
 # Weekly Activities (week 33 - August 16th, 2013)
 ## Activities during last week
 #### Meetings
@@ -24,8 +86,7 @@ http://www.doodle.com/48uzb3h6sfn6u6br
 
 #### WP1 Scrum Agenda
 
-* no meeting unless requested during one of the other Scrum events.
-
+* WP1 topics arte covered by the PMB agenda
 
 # Weekly Activities (week 32 - August 9nd, 2013)
 ## Activities during last week
