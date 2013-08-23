@@ -59,7 +59,7 @@ c) Feed back via Questionnaire from all parties who will commit contributions to
 
 #### WP1 Scrum Agenda
 
-* no meeting unless requested during one of the other Scrum events.
+*  WP1 topics arte covered by the PMB agenda.
 
 # Weekly Activities (week 33 - August 16th, 2013)
 ## Activities during last week
