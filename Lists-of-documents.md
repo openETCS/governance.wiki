@@ -7,4 +7,4 @@
 | | Change /Problem Management Process | 0.1.0 | Izaskun de la Torre | | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Change-Problem%20Process"> ChangeProblemProcess </a> |
 | | Planned Review Template | 0.1.0 | Ainhoa Gracia | | Under review | 16/07/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> ReviewPlanTemplate </a> | 
 | | Software Configuration Management Process (SCMP) | 0.1.0 | Juergen Weiss | | In progress | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/SCMP"> SCMP </a> | 
-| | Scrum meetings minutes | - | Bern Hekele | | In progress - updated | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/scrumMeetings"> SCMP </a> | 
+| | Scrum meetings minutes | - | Bernd Hekele | | In progress - updated | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/scrumMeetings"> SCMP </a> | 
