@@ -17,11 +17,11 @@ Project BackLog to complete the QA Plan
 | 22 | Chapter 8.1 | Prepare Traceability Matrix. Identify traceability requirements. | First draft (SQS), ?? | | | | Medium |
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss | In progress | 31.07.2013 | Open | High | 
 | 27 | Chapter 10 | Publishing guidelines | Stefan Rieger | In progress | | | Medium |
-| 28 | All, Chapter 1 | Abbreviations and Naming Conventions | Bernd Hekele, Jan Welte | | 08.08.2013 | | Medium |
+| 28 | All, Chapter 1 | Abbreviations and Naming Conventions | Bernd Hekele, Jan Welte | | 23.08.2013 | | Medium |
 | 29 | Procedures | Code Review Process | Bernd Hekele | | | | Medium | 
 | 30 | Procedures | Training Process | SQS | | | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
-| 32 | Template | Competence Matrix Template | Jan Welte | |08.08.2013 | | Medium | 
+| 32 | Template | Competence Matrix Template | Jan Welte | |23.08.2013 | | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
 
