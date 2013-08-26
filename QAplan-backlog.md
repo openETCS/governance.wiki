@@ -24,7 +24,7 @@ Project BackLog to complete the QA Plan
 | 29 | Procedures | Code Review Process | Bernd Hekele | | | | Medium | 
 | 30 | Procedures | Training Process | SQS | | | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
-| 32 | Template | Competence Matrix Template | Jan Welte | | | | Medium | 
+| 32 | Template | Competence Matrix Template | Jan Welte | |08.08.2013 | | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
 | 35 | Procedure | Nomenclature definition | SQS, IT | First version done (to be discussed) | 12.07.2013 | All | Medium |
