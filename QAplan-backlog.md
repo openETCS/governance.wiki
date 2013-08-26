@@ -7,10 +7,10 @@ Project BackLog to complete the QA Plan
 | 2 | All | Propose Technologies/tools to be used for: Change/Problem Management process, Configuration Management process, Implement Traceability Matrix | SQS, IT | In process | - | All | |
 | 10 | Chapters 3.3 | QA Management | SQS | ToDo | - | Open | Medium |
 | 12 | Annex A (to Chapter 4.1) | Roles: Elaborate Required Competence Matrix (RCM) Open ETCS project Roles | Bernd Hekele | ToDo | - | Open | Medium |
-| 13 | Annex B (to Chapter 4.1) |  Roles: Elaborate Required SCRUM Roles and Competence Matrix (RCM) |  Merlin Polkam. Addressed 11/06/2013 | In process | 31.07.2013 | Open | Medium | 
+| 13 | Annex B (to Chapter 4.1) |  Roles: Elaborate Required SCRUM Roles and Competence Matrix (RCM) |  Merlin Pokam. Addressed 11/06/2013 | In process | 31.07.2013 | Open | Medium | 
 | 14 | Annexes C and D (to Chapters 4.2 and 4.3) | Roles: Elaborate RCM Software and Tool Chain, according to CENELEC | Jan Welte. Addressed 11/06/2013 | In progress (RCM Software done, Tool chain in progress) | 31.07.2013 | Open | Medium | 
 | 16 | Annex E (to Chapter 5) | Methods and Tools: Requirements &amp; Architecture (Preliminary and Maintain) | Marielle Petit-Doche. Addressed 11/06/2013 Accepted | In Progress | 21.06.2013 First Contributions 11.07.2013 Update | Open | Medium | 
-| 17 | Annex E (to Chapter 5) | Methods and Tools: Testing, Verification and Validation (Preliminary and Maintain) | Merlin Polkam. Addressed 11/06/2013 | | | | Medium |
+| 17 | Annex E (to Chapter 5) | Methods and Tools: Testing, Verification and Validation (Preliminary and Maintain) | Merlin Pokam. Addressed 11/06/2013 | | | | Medium |
 | 18 | Annex E (to Chapter 5) | Methods and Tools: Safety, Maintainability (Preliminary and Maintain) | Jan Welte. Addressed 11/06/2013 Accepted | | | | Medium |
 | 20 | Chapter 6.2 &amp; 6.3 | Documentation Structure (tool chain) - Quality Control and Monitoring | SQS, IT - Jan Welte | In process | - | Bernd Hekele - Jan Welte | Medium |
 | 21 | Chapter 7 | Documentation Control, including the Review Process | SQS, IT | In process | 31.07.2013 | | High |
