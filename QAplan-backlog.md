@@ -16,7 +16,6 @@ Project BackLog to complete the QA Plan
 | 21 | Chapter 7 | Documentation Control, including the Review Process | SQS, IT | In process | 31.07.2013 | | High |
 | 22 | Chapter 8.1 | Prepare Traceability Matrix. Identify traceability requirements. | First draft (SQS), ?? | | | | Medium |
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss | In progress | 31.07.2013 | Open | High | 
-| 27 | Chapter 10 | Publishing guidelines | Stefan Rieger | In progress | | | Medium |
 | 28 | All, Chapter 1 | Abbreviations and Naming Conventions | Bernd Hekele, Jan Welte | | 23.08.2013 | | Medium |
 | 29 | Procedures | Code Review Process | Bernd Hekele | | | | Medium | 
 | 30 | Procedures | Training Process | SQS | | | | Medium | 
@@ -45,6 +44,7 @@ Project BackLog to complete the QA Plan
 | 24 | Chapter 8.3 | Fault Management Process: review, complete and prepare. | SQS, IT | 19.06.2013 |Bernd Hekele | 
 | 25 | Chapter 8.4 | Prepare a grieving handling process | Bernd Hekele | 18.07.2013 | |  
 | 26 | Chapter 9 | Supplier control | SQS, IT | 22.07.2013 | All |  
+| 27 | Chapter 10 | Publishing guidelines | Stefan Rieger | 22.07.2013 | All | 
 | 35 | Procedure | Nomenclature definition | SQS, IT | 12.07.2013 | All | 
              
 #### QA Plan Deliveries
