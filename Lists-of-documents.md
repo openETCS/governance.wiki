@@ -52,7 +52,7 @@
             </td>
             <td width="53" valign="top">
                 <p>
-                    0.9.5.4
+                    0.10.0
                 </p>
             </td>
             <td width="63" valign="top">
@@ -89,7 +89,7 @@
             </td>
             <td width="430" valign="top">
                 <p>
-                    <a href="https://github.com/openETCS/governance/tree/RC_QAPlan_0.9.5.4/QA%20Plan">
+                    <a href="https://github.com/openETCS/governance/tree/master/QA%20Plan">
                         QAPlan
                     </a>
                 </p>
