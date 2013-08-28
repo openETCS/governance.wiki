@@ -17,7 +17,6 @@ Project BackLog to complete the QA Plan
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss | In progress | 31.07.2013 | Open | High | 
 | 28 | All, Chapter 1 | Abbreviations and Naming Conventions | Bernd Hekele, Jan Welte | | 23.08.2013 | | Medium |
 | 29 | Procedures | Code Review Process | Bernd Hekele | | | | Medium | 
-| 30 | Procedures | Training Process | Izaskun de la Torre (SQS) | | | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
 | 32 | Template | Competence Matrix Template | Jan Welte | |23.08.2013 | | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
@@ -45,6 +44,7 @@ Project BackLog to complete the QA Plan
 | 25 | Chapter 8.4 | Prepare a grieving handling process | Bernd Hekele | 18.07.2013 | |  
 | 26 | Chapter 9 | Supplier control | Izaskun de la Torre (SQS) | 22.07.2013 | All |  
 | 27 | Chapter 10 | Publishing guidelines | Stefan Rieger | 22.07.2013 | All | 
+| 30 | Procedures | Training Process | Izaskun de la Torre (SQS) | 28.08.2013 | All | 
 | 35 | Procedure | Nomenclature definition | Izaskun de la Torre (SQS) | 12.07.2013 | All | 
              
 #### QA Plan Deliveries
