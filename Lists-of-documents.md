@@ -6,5 +6,7 @@
 | | Revision Review Process | 0.2.0 | Ainhoa Gracia | Bernd Hekele - Jan Welte - Merlin Pokam - Michael Jastram - Klaus-Rüdiger Hase - Cyryl Cornu - Sylvain Baro | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Review%20Process"> ReviewProcess </a> |
 | | Change /Problem Management Process | 0.1.0 | Izaskun de la Torre | | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Change-Problem%20Process"> ChangeProblemProcess </a> |
 | | Planned Review Template | 0.1.0 | Ainhoa Gracia | | Under review | 16/07/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> ReviewPlanTemplate </a> | 
-| | Software Configuration Management Process (SCMP) | 0.1.0 | Juergen Weiss | | In progress | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/SCMP"> SCMP </a> | 
+| | Software Configuration Management Process (SCMP) | 0.1.0 | Juergen Weiss | | In progress | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/SCMP"> SCMP </a> |
+| | Documentation Control | 0.1.0 | Ainhoa Gracia | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Document%20Control%20Process"> Documentation Control </a>  |  
+| | Training Process | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | - |  
 | | Scrum meetings minutes | - | Bernd Hekele | | In progress - updated | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/scrumMeetings"> SCMP </a> | 
