@@ -51,7 +51,7 @@ Project BackLog to complete the QA Plan
 
 | Nr | Date | Back log IDs Implemented | Responsible | Contributors/Reviewers | 
 | ---- | ---- | ---- | ---- | ---- | 
-| 1 | 20.05.2013 | 4, 5, 6, 11, 15 and 16 | SQS, IT |  Bernd Hekele | 
-| 2 | 28.06.2013 | 7, 19 y 24 | SQS, IT | Bernd Hekele | 
-| 3 | 31.07.2013 | 16 | Marielle Petit-Doche; SQS, IT | Bernd Hekele | 
-| 4 | 31.07.2013 | 3, 21, 23, 25 | SQS, IT, Bernd Hekele, Jürgen Weiss | |    
+| 1 | 20.05.2013 | 4, 5, 6, 11, 15 and 16 | Izaskun de la Torre (SQS) |  Bernd Hekele | 
+| 2 | 28.06.2013 | 7, 19 y 24 | Izaskun de la Torre (SQS) | Bernd Hekele | 
+| 3 | 31.07.2013 | 16 | Marielle Petit-Doche; Izaskun de la Torre (SQS) | Bernd Hekele | 
+| 4 | 31.07.2013 | 3, 21, 23, 25 | Izaskun de la Torre (SQS), Bernd Hekele, Jürgen Weiss | |    
