@@ -14,4 +14,6 @@
 | | Training Needs Matrix Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingNeedsMatrixTemplate </a> | 
 | | Training Records Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingRecordsTemplate </a> | 
 | | Training Storage Record Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingStorageRecordTemplate </a> | 
+| | Training Evaluation Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingEvaluationTemplate </a> | 
+| | Training Satisfaction Questionnaire Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingSatisfactionQuestionnaireTemplate </a> | 
 | | Scrum meetings minutes | - | Bernd Hekele | | In progress - updated | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/scrumMeetings"> Scrum Meetings </a> | 
