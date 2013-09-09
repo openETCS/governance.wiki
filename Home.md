@@ -8,6 +8,10 @@ For each weekly GotoMeeting notes will be taken and posted as LaTeX as well as P
 #### [Project Management] (https://github.com/openETCS/governance/wiki/Project-Management)
 Learning from WP7 and WP4 we now start to give an weekly overview on upcoming events and work done.
 #### [PCC Meeting Minutes](https://github.com/openETCS/management/wiki/_pages) AND [Folder](https://github.com/openETCS/governance/tree/master/PCC-Meetings)
+* [1st PCC](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020130414%20PCC.pdf)
+* [2nd PCC](https://github.com/openETCS/management/wiki/PCC-Minutes-130701)
+* [3rd PCC](https://github.com/openETCS/management/wiki/PCC-Minutes-130806)
+* [4th PCC Agenda](PCC-Meetings/PCC Meeting 2013-10-08 Agenda.pdf)
 The first PCC meeting was stored in this place, notes aretaken and posted as LaTeX as well as PDF formatted documents on this repository. All other PCC meetings are available in the Management Wiki [Pages](https://github.com/openETCS/management/wiki/_pages). Comments, remarks, or any change request should be posted within 30 days after the meeting by using the issue tracker, if possible at least 2 weeks before the next PCC meeting in oder to address this issue during the following meeting. Otherwise the meeting minutes are considered as generally accepted.
 #### [Quality Assurance Plan](https://github.com/openETCS/governance/tree/master/QA%20Plan)
 The Quality Assurance Plan (QA Plan) is currently under development and describes working processes and all kinds of quality aspects for the openETCS project. As long as the QA plan has not yet been finalized, equivalent rules and the [openETCS development process](https://github.com/openETCS/ecosystem/wiki) in analogy to the eclipse development process have to be applied. 
