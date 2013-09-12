@@ -1,4 +1,53 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 37 - September 13th, 2013)
+## Activities during last week
+#### Meetings
+
+* D7.1 Review Sessions
+Our update on the openETCS project strategy is now being reflected in the "Report on the Final Choice of the Primary Toolchain" document. This document has been reviewed in several sessions during the recent days. It is coming closer to a point of  "common understanding" of the strategy.
+
+* PCC and Braunschweig Workshop
+
+Since the change of the strategy is a major decision for the openETCS work we plan to put it in focus in our October Braunschweig workshop. In Braunschweig, we need to
+ * explain the strategy to the openETCS community in a face-to-face (PCC),
+ * get confirmation by our partners for the strategy,
+ * get an confirmation on resource coverage for the agreed upon branches,
+ * kick-off the openETCS SRS modelling work.
+
+**Your Help is Needed!**
+
+Please, help us preparing this decision with an update of this [Doodle](http://doodle.com/u9vwie4xkb3tm6v28uzwqkkq/admin?#table)
+
+The Braunschweig Workshop agenda is available [here](https://github.com/openETCS/validation/wiki/Workshop-on-%22Results-on-VnV-and-Secondary-Toolchain%E2%80%9D#workshop-agenda).
+
+If you did not yet indicate your participation, please have a look at the following Doodle
+(http://doodle.com/3p9td753gbw5mp4wmzdzcs8n/admin?#table) to make your plan visible.
+
+In addition we have a walk-thru the QA-plan and the kick-off of WP5.
+
+#### Project Management
+* Signed copies Metric: (12 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+
+#### Reporting 
+* Itea progress report for first half 2013 has reached ITEA. Thanks for your contribution.
+
+#### Quality Assurance
+* Quality meeting took place, backlog has been updated according to the current state. The work on the QA plan is steadily proceeding. We want to release the version for the QA-plan Braunschweig review meeting in week 39.
+
+* QA final review meeting  (for first release) should take place not later than October/early November, so that a valid QA plan is in place when major modeling activities are started.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+1. D7.1 Document Status
+2. Braunschweig Workshop Agenda
+3. PCC Agenda
+4. SCRUM Agenda
+
+#### WP1 Scrum Agenda
+
+1. SCRUM update
+
 # Weekly Activities (week 34 - August 23rd, 2013)
 ## Activities during last week
 #### Meetings
