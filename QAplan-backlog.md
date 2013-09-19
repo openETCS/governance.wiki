@@ -13,10 +13,10 @@ Project BackLog to complete the QA Plan
 | 20 | Chapter 6.2 &amp; 6.3 | Documentation Structure (tool chain) - Quality Control and Monitoring | Izaskun de la Torre (SQS) - Jan Welte | In process | - | Bernd Hekele - Jan Welte | Medium |
 | 22 | Chapter 8.1 | Prepare Traceability Matrix. Identify traceability requirements. | First draft (Izaskun de la Torre (SQS)), ?? | In progress | 13.09.2013 | | Medium |
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss | In progress | 31.07.2013 | Open | High | 
-| 28 | All, Chapter 1 | Abbreviations and Naming Conventions | Bernd Hekele, Jan Welte | | 23.08.2013 | | Medium |
-| 29 | Procedures | Code Review Process | Bernd Hekele | | | | Medium | 
+| 28 | All, Chapter 1 | Abbreviations and Naming Conventions | Bernd Hekele, Jan Welte |Done in branch 0.9.5.4 | 23.08.2013 | | Medium |
+| 29 | Procedures | Code Review Process | Bernd Hekele | | 20.09.2013 (descripcion on QA Plan), External description XX.XX.XXXX | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
-| 32 | Template | Competence Matrix Template | Jan Welte | |23.08.2013 | | Medium | 
+| 32 | Template | Competence Matrix Template | Jan Welte | Open |20.09.2013 |  | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
 
