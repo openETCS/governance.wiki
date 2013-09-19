@@ -6,8 +6,6 @@ Project BackLog to complete the QA Plan
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | 
 | 2 | All | Propose Technologies/tools to be used for: Change/Problem Management process, Configuration Management process, Implement Traceability Matrix | Izaskun de la Torre (SQS) | In process | - | All | |
 | 10 | Chapters 3.3 | QA Management | Izaskun de la Torre (SQS) | ToDo | - | Open | Medium |
-| 12 | Annex A (to Chapter 4.1) | Roles: Elaborate Required Competence Matrix (RCM) Open ETCS project Roles | Bernd Hekele | ToDo | - | Open | Medium |
-| 13 | Annex B (to Chapter 4.1) |  Roles: Elaborate Required SCRUM Roles and Competence Matrix (RCM) |  Merlin Pokam. Addressed 11/06/2013 | In process | 31.07.2013 | Open | Medium | 
 | 14 | Annexes C and D (to Chapters 4.2 and 4.3) | Roles: Elaborate RCM Software and Tool Chain, according to CENELEC | Jan Welte. Addressed 11/06/2013 | In progress (RCM Software done, Tool chain in progress) | 31.07.2013 | Open | Medium | 
 | 16 | Annex E (to Chapter 5) | Methods and Tools: Requirements &amp; Architecture (Preliminary and Maintain) | Marielle Petit-Doche. Addressed 11/06/2013 Accepted | In Progress | 21.06.2013 First Contributions 11.07.2013 Update | Open | Medium | 
 | 17 | Annex E (to Chapter 5) | Methods and Tools: Testing, Verification and Validation (Preliminary and Maintain) | Merlin Pokam. Addressed 11/06/2013 | | | | Medium |
@@ -36,6 +34,8 @@ Project BackLog to complete the QA Plan
 | 8 | Chapter 3.1 and 3.2 | Project and Product Life-cycle | Izaskun de la Torre (SQS) | 01.07.2013 | | 
 | 9 | Chapters 3.2.1 and 3.2.2 | OpenETCS Software and Tool Chain life-cycle | Jan Welte | 31.07.2013 | All| Medium |
 | 11 | Chapter 4 | Roles: include overview and explanations for each sub-chapter | Izaskun de la Torre (SQS) | 17.05.2013 |  Bernd Hekele |
+| 12 | Annex A (to Chapter 4.1) | Roles: Elaborate Required Competence Matrix (RCM) Open ETCS project Roles | Bernd Hekele | 17.09.2013|  |
+| 13 | Annex B (to Chapter 4.1) |  Roles: Elaborate Required SCRUM Roles and Competence Matrix (RCM) |  Bernd Hekele | 17.09.2013 |  | 
 | 15 | Chapter 4.4 | Elaborate Monitoring and Control Activities to be performed | Izaskun de la Torre (SQS) | 17.05.2013 | |
 | 16 | Chapter 5 | Methods and Tools: Overview chapter and explanations for each subchapter | Izaskun de la Torre (SQS) | 22.05.2013 | |
 | 19 | Chapter 6 &amp; 6.1 | Introduction to the section and 6.1 | Izaskun de la Torre (SQS) | 12.07.2013 | Bernd Hekele - Jan Welte | 
