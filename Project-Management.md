@@ -1,4 +1,38 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 38 - September 20th, 2013)
+## Activities during last week
+#### Meetings
+
+* PCC and Braunschweig Workshop
+No changes in the plan. Agenda is out for the meeting.
+We have been made aware of two issues being critical for the success of our strategy:
+
+* https://github.com/openETCS/model-evaluation/issues/21 about decision making and
+* https://github.com/openETCS/governance/issues/60 about management in openETCS project.
+
+We are adviced to prepare the PCC with focus on those issues. A meeting is foreseen in week 40 to discuss and agree on the way to proceed. Invitation to the relevant people will follow after the PMB.
+
+#### Project Management
+* Signed copies Metric: (13 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+
+#### Reporting 
+* Itea progress report for first half 2013 has reached ITEA. Thanks for your contribution.
+
+#### Quality Assurance
+* Quality meeting took place, backlog has been updated according to the current state.
+* We plan to release the version for the QA-plan Braunschweig review meeting in week 39.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+1. D7.1 Document Status
+2. PCC preparation meeting
+3. SCRUM Agenda
+
+#### WP1 Scrum Agenda
+
+1. SCRUM update
+
 # Weekly Activities (week 37 - September 13th, 2013)
 ## Activities during last week
 #### Meetings
