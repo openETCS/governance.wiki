@@ -6,8 +6,8 @@
 | | Revision Review Process | 0.2.0 | Ainhoa Gracia | Bernd Hekele - Jan Welte - Merlin Pokam - Michael Jastram - Klaus-Rüdiger Hase - Cyryl Cornu - Sylvain Baro | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Review%20Process"> ReviewProcess </a> |
 | | Change /Problem Management Process | 0.1.0 | Izaskun de la Torre | | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Change-Problem%20Process"> ChangeProblemProcess </a> |
 | | Software Configuration Management Process (SCMP) | 0.1.0 | Juergen Weiss | | In progress | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/SCMP"> SCMP </a> |
-| | Documentation Control | 0.1.0 | Ainhoa Gracia | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Document%20Control%20Process"> Documentation Control </a>  |  
-| | Training Process | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Training%20Process"> Training Process </a> |
+| | Documentation Control | 0.1.0 | Ainhoa Gracia | | Under revision | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/RC_DocumentControlProcess_0.1.0/Document%20Control%20Process"> Documentation Control </a>  |  
+| | Training Process | 0.1.0 | Izaskun de la Torre | | Under revision | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/RC_TrainingProcess_0.1.0/Training%20Process"> Training Process </a> |
 | | Planned Review Template | 0.1.0 | Ainhoa Gracia | | Under review | 16/07/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> ReviewPlanTemplate </a> | 
 | | Training Attendance Record Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> AttendanceRecordTemplate </a> | 
 | | Training Feedback Report Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingFeedbackReportTemplate </a> |  
@@ -16,4 +16,6 @@
 | | Training Storage Record Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingStorageRecordTemplate </a> | 
 | | Training Evaluation Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingEvaluationTemplate </a> | 
 | | Training Satisfaction Questionnaire Template | 0.1.0 | Izaskun de la Torre | | In progress | 28/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TrainingSatisfactionQuestionnaireTemplate </a> | 
+| | Competence Matrix Template | 0.1.0 | Jan Welte | | In progress | 19/09/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> CompetenceMatrixTemplate </a> |
+| | Traceability Matrix Template | 0.1.0 | Izaskun de la Torre | | In progress | 23/09/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TraceabilityMatrixTemplate </a> | 
 | | Scrum meetings minutes | - | Bernd Hekele | | In progress - updated | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/scrumMeetings"> Scrum Meetings </a> | 
