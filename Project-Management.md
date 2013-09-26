@@ -1,4 +1,48 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 39 - September 27th, 2013)
+## Activities during last week
+#### Meetings
+
+* PCC and Braunschweig Workshop
+We want to use the PMB to have a final walk thru the agenda. The PCC is planned extended with a discussion on the openETCS Charter. In addition, we want to have a clear decision on the upcoming tasks in WP3 and WP7.
+ 
+We will pick the following issues on tomorrows agenda as well:
+* https://github.com/openETCS/model-evaluation/issues/21 about decision making and
+* https://github.com/openETCS/governance/issues/60 about management in openETCS project.
+
+#### Project Management
+* Signed copies Metric: (14 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+
+#### Reporting 
+* Itea progress report for first half 2013 has reached ITEA. Thanks for your contribution.
+
+#### Quality Assurance
+* Quality meeting took place, backlog has been updated according to the current state.
+* We plan to release the version for the QA-plan Braunschweig review meeting in week 39.
+* The QA-Plan Review session agenda is in preparation and will be communicated soon.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+1. One issue is the decision process concerning modeling and tools development strategy.
+2. Two issues have been posted, which are linked to 1.):
+
+    a.): "Find out whether WP leadership has managerial authority over the WP resources "    https://github.com/openETCS/governance/issues/60 
+
+   b.): "Should partners spending more effort (i.e. person months) in the tool chain/modelling have more weight on their votes?" https://github.com/openETCS/model-evaluation/issues/21 
+
+3. Preparation of the ITEA2&ARTEMIS Summit in Stockholm: openETCS needs to be present and the following artifacts needs to be prepared: http://www.doodle.com/9my7eefabsirnq2e 
+
+4. Upcoming milestone for deliverables T0+12...T0+18 :
+
+5. AOB:
+
+   PCA signature returns ==> please communicate to your organization to expedite the process! 
+
+#### WP1 Scrum Agenda
+
+1. SCRUM update
+
 # Weekly Activities (week 38 - September 20th, 2013)
 ## Activities during last week
 #### Meetings
