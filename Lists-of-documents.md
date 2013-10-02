@@ -19,4 +19,4 @@
 | | Competence Matrix Template | 0.1.0 | Jan Welte | | In progress | 19/09/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> CompetenceMatrixTemplate </a> |
 | | Traceability Matrix Template | 0.1.0 | Izaskun de la Torre | | In progress | 23/09/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Templates"> TraceabilityMatrixTemplate </a> | 
 | | Scrum meetings minutes | - | Bernd Hekele | | In progress - updated | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/scrumMeetings"> Scrum Meetings </a> | 
-| | openETCS Publishing Guideline | | Stefan Rieger | | completed | July 2013 | <a href="https://github.com/openETCS/Dissemination/tree/master/PublishingGuideline">Publishing Guideline</a>
+| | openETCS Publishing Guideline | | Stefan Rieger | Stefan Rieger | completed | July 2013 | <a href="https://github.com/openETCS/Dissemination/tree/master/PublishingGuideline">Publishing Guideline</a>
