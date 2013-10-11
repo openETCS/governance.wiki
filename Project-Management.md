@@ -1,4 +1,49 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 41 - October, 11th, 2013)
+## Activities during last week
+#### Meetings
+
+* Braunschweig Workshop
+We enjoyed a productive and constructive meeting in Brauschweig. Thanks to our Hosts DLR and Siemens for the magnificient support.
+
+The presentations and meeting minutes (where relevant) will be published in Github and linked to the invitation.
+
+Major results:
+* Common Understanding and agreement on the main toolchain Decisions 
+* If not Kick-Off so at least short term action plan for starting of WP3 SysML modelling
+* Kick-Off of WP5
+* Presentation and review of the major openETCS process and the QA-Plan
+* Room and Time to discuss concepts and plans for all workpackages
+
+#### Project Management
+* Signed copies Metric: (15 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+
+#### Reporting 
+* Itea progress report for first half 2013 has reached ITEA. Thanks for your contribution.
+* We have some feeedback with the request to update the deliverable. Peter is coordinating.
+
+#### Quality Assurance
+* QA-Plan has been discussed and agreed on Brauschweig workshop
+* There is now the plan to go to the management mode in QA.
+* But there is also stil some need for extensions. Have a look at the QA-Plan backlog.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+1. Status / open Issues related to our ITEA REport
+2. openETCS Charta
+3. ITEA meeting in Stockholm: participation
+4. Braunschweig Meeting Summary
+5. Update on WP3 proposal
+6. a.o.b.
+
+   PCA signature returns ==> please communicate to your organization to expedite the process! 
+
+#### WP1 Scrum Agenda
+
+1. SCRUM update
+
+
 # Weekly Activities (week 39 - September 27th, 2013)
 ## Activities during last week
 #### Meetings
