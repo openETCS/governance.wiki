@@ -7,12 +7,14 @@ No special events this week.
 
 We need to prepare for the ITEA Co-Summit (Stockholm 2.12. - 3.12.)
 
-Next week, a WP3 task force meeting is planned to take place in Charlois.
-Target is the kick-off of WP3 SysML modelling activities.
+Next week, a WP3 task force meeting is planned to take place in Charleroi.
+Target of the meeting hosted at Alstom is the kick-off of WP3 SysML modelling activities.
 
 The meeting is scheduled from October 22nd to October 23rd. Major contributors in WP3 are invited to the meeting.
 
 #### Project Management
+* We do not have complete confirmation of efforts planned for WP3 SysML modelling https://github.com/openETCS/SSRS/issues/65
+
 * Signed copies Metric: (15 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
 
 #### Reporting 
