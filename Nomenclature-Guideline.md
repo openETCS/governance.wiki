@@ -1,6 +1,6 @@
 This guidance aims to explain the rules for naming the configuration items (CI) of openETCS project.
 
-![Nomenclature](https://github.com/openETCS/governance/wiki/images/Nomenclature/nomenclature.jpg)
+![Nomenclature](https://github.com/openETCS/governance/wiki/images/Nomenclature/nomenclature1.jpg)
 
 
 The CI nomeclature has the following components:
@@ -19,6 +19,14 @@ The CI nomeclature has the following components:
 </OL>
 <li><em><u>Task id:</u></em> An alphanumeric code that represents the openETCS task to which the CI is related.
 <li><em><u>Name:</u></em> The selected name should be relevant to the task and content
-<li><em><u>Version:</u></em> see [versioning artifacts](https://github.com/openETCS/ecosystem/wiki/Versioning-artifacts) in ecosystem wiki
 </OL>
-<em>Example: D1.3.1_QAPlan_0.9.5.4</em>
+
+Version numbers should not be reflected in file names, only within the file of an artifact.
+
+Once a release is done, the latest state of this file can be copied to another location (folder) to make it available for download. These copies are not changed anymore and can include the version number in the file name. see [versioning artifacts](https://github.com/openETCS/ecosystem/wiki/Versioning-artifacts) in ecosystem wiki
+
+<em>Example: D1.3.1_QAPlan</em>
+
+![Nomenclature](https://github.com/openETCS/governance/wiki/images/Nomenclature/nomenclature.jpg)
+
+<em>Example of a release: D1.3.1_QAPlan_0.9.5.4</em>
