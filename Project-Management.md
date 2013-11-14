@@ -5,8 +5,9 @@ You will find this information in our workspace: https://github.com/openETCS/gov
 
 No special events this week. 
 
-* Upcoming event: ITEA Co-Summit (Stockholm 2.12. - 3.12.)
-* The second WP3 task force meeting is scheduled for 26th November - 29th of November in Berlin (Siemens location). Target of the meeting hosted at Siemens is the evaluation of WP3 SysML modelling activities.
+* 1. openETCS charta creation meeting 2.12. Munich, Völckerstrasse 
+* Upcoming event: ITEA Co-Summit (Stockholm 3.12. - 5.12.)
+* The second WP3 task force meeting is scheduled for 26th November - 28th of November in Berlin (Siemens location). Target of the meeting hosted at Siemens is the evaluation of WP3 SysML modelling activities.
 
 #####We plan for a couple of workshops at the beginning of 2014:
 
@@ -28,13 +29,14 @@ The meeting is scheduled from October 22nd to October 25th. Major contributors i
 #### Project Management
 * Signed copies Metric: (16 + 2 electronical out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
 * We have informed the partners where a signature has not been received in paper yet in Munich.
+* We started activities on the openETCS Charta.
 
 #### Reporting 
 * You can see the actual progress information here: https://github.com/openETCS/management/wiki/State-of-Deliverables
 * Note: these figures are taken by partners for regular reporting. Make sure the figures are up-to-date.
 
 #### Quality Assurance
-As proposed in Brauschweig, we now started the QA Monitoring phase. Izaskun will drive this activity.
+QA Monitoring phase is active. Contact Izaskun for information on this activity.
 
 ## Agenda for Friday Scrum Telco:
 
