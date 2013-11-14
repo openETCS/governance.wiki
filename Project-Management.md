@@ -1,4 +1,51 @@
 You will find this information in our workspace: https://github.com/openETCS/governance/wiki/Project-Management.
+# Weekly Activities (week 46 - November, 15th, 2013)
+## Activities during last week
+#### Meetings
+
+No special events this week. 
+
+Upcoming event: ITEA Co-Summit (Stockholm 2.12. - 3.12.)
+
+#####We plan for a couple of workshops.
+
+* The second WP3 task force meeting is scheduled for 26th November - 29th of November in Berlin (Siemens location). Target of the meeting hosted at Siemens is the evaluation of WP3 SysML modelling activities.
+
+* We would like to have the Scade training in Munich in the week 7th to 10th, probably 3 days out of 4.
+* The date is not yet confirmed by Esterel. We will send an invitation to the project as soon as the date is fixed.
+* We do not plan for a French or English session in France since we had not sufficient participation in the Doodle.
+
+* we plan for a project event in Munich: https://github.com/openETCS/governance/wiki/%7C-M:-2014.01.14...16-January-Munich-openETCS-Meetings-(1st-Draft). The meeting agenda is currently under planning. Your contribution is requested. Details will be discussed on the PMB.
+
+* we plan for a Safety Workshop in Nurenberg: https://github.com/openETCS/governance/wiki/%7C-M:-2014.02.18...20-February-Nuremberg-Safety-Assessment-Workshop.
+
+This meeting needs confirmation by AEbt
+
+Next week, a WP3 task force meeting is planned to take place in Charleroi.
+Target of the meeting hosted at Alstom is the kick-off of WP3 SysML modelling activities.
+
+The meeting is scheduled from October 22nd to October 25th. Major contributors in WP3 are invited to the meeting.
+
+#### Project Management
+* We do not have complete confirmation of efforts planned for WP3 SysML modelling https://github.com/openETCS/SSRS/issues/65
+
+* Signed copies Metric: (15 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+
+#### Reporting 
+
+#### Quality Assurance
+As proposed in Brauschweig, we now started the QA Monitoring phase. Izaskun will drive this activity.
+
+## Agenda for Friday Scrum Telco:
+
+#### PMB Scrum Agenda
+1. WP3: Discussion, Final confirmation of Effort Planning (some infomation is not yet confirmed)
+2. WP3: SCADE Training needs: please follow this Doodle http://doodle.com/dgx7emaatfd6zaqg
+3. openETCS Participation at Itea Summit (Stockholm)
+4. WP1: openETCS Task Force for Charta
+
+   PCA signature returns ==> please communicate to your organization to expedite the process! 
+
 # Weekly Activities (week 41 - October, 18th, 2013)
 ## Activities during last week
 #### Meetings
