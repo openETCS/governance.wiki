@@ -5,11 +5,10 @@ You will find this information in our workspace: https://github.com/openETCS/gov
 
 No special events this week. 
 
-Upcoming event: ITEA Co-Summit (Stockholm 2.12. - 3.12.)
-
-#####We plan for a couple of workshops.
-
+* Upcoming event: ITEA Co-Summit (Stockholm 2.12. - 3.12.)
 * The second WP3 task force meeting is scheduled for 26th November - 29th of November in Berlin (Siemens location). Target of the meeting hosted at Siemens is the evaluation of WP3 SysML modelling activities.
+
+#####We plan for a couple of workshops at the beginning of 2014:
 
 * We would like to have the Scade training in Munich in the week 7th to 10th, probably 3 days out of 4.
 * The date is not yet confirmed by Esterel. We will send an invitation to the project as soon as the date is fixed.
@@ -19,7 +18,7 @@ Upcoming event: ITEA Co-Summit (Stockholm 2.12. - 3.12.)
 
 * we plan for a Safety Workshop in Nurenberg: https://github.com/openETCS/governance/wiki/%7C-M:-2014.02.18...20-February-Nuremberg-Safety-Assessment-Workshop.
 
-This meeting needs confirmation by AEbt
+** This meeting needs confirmation by AEbt**
 
 Next week, a WP3 task force meeting is planned to take place in Charleroi.
 Target of the meeting hosted at Alstom is the kick-off of WP3 SysML modelling activities.
@@ -27,11 +26,12 @@ Target of the meeting hosted at Alstom is the kick-off of WP3 SysML modelling ac
 The meeting is scheduled from October 22nd to October 25th. Major contributors in WP3 are invited to the meeting.
 
 #### Project Management
-* We do not have complete confirmation of efforts planned for WP3 SysML modelling https://github.com/openETCS/SSRS/issues/65
-
-* Signed copies Metric: (15 out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+* Signed copies Metric: (16 + 2 electronical out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
+* We have informed the partners where a signature has not been received in paper yet in Munich.
 
 #### Reporting 
+* You can see the actual progress information here: https://github.com/openETCS/management/wiki/State-of-Deliverables
+* Note: these figures are taken by partners for regular reporting. Make sure the figures are up-to-date.
 
 #### Quality Assurance
 As proposed in Brauschweig, we now started the QA Monitoring phase. Izaskun will drive this activity.
