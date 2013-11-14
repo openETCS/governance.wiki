@@ -19,12 +19,7 @@ No special events this week.
 
 * we plan for a Safety Workshop in Nurenberg: https://github.com/openETCS/governance/wiki/%7C-M:-2014.02.18...20-February-Nuremberg-Safety-Assessment-Workshop.
 
-** This meeting needs confirmation by AEbt**
-
-Next week, a WP3 task force meeting is planned to take place in Charleroi.
-Target of the meeting hosted at Alstom is the kick-off of WP3 SysML modelling activities.
-
-The meeting is scheduled from October 22nd to October 25th. Major contributors in WP3 are invited to the meeting.
+**This meeting needs confirmation by AEbt**
 
 #### Project Management
 * Signed copies Metric: (16 + 2 electronical out of 32) of the PCA have been received now at Munich. Please, make sure your company signs the document in near future. 
@@ -41,10 +36,10 @@ QA Monitoring phase is active. Contact Izaskun for information on this activity.
 ## Agenda for Friday Scrum Telco:
 
 #### PMB Scrum Agenda
-1. WP3: Discussion, Final confirmation of Effort Planning (some infomation is not yet confirmed)
-2. WP3: SCADE Training needs: please follow this Doodle http://doodle.com/dgx7emaatfd6zaqg
-3. openETCS Participation at Itea Summit (Stockholm)
-4. WP1: openETCS Task Force for Charta
+1. Meeting Organisation Scade: Training (Bernd)
+2. Meeting Organisation Munich Session (Bernd): https://github.com/openETCS/governance/wiki/%7C-M:-2014.01.14...16-January-Munich-openETCS-Meetings-(1st-Draft) 
+3. Status Reporting (Peter) https://github.com/openETCS/management/wiki/State-of-Deliverables 
+4. openETCS charta (Klaus-Rüdiger)
 
    PCA signature returns ==> please communicate to your organization to expedite the process! 
 
