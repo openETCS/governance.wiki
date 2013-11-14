@@ -5,20 +5,18 @@ Project BackLog to complete the QA Plan
 | ID | Chapter of the QAP | Description | Responsible for implementation | Status of implementation |  Deadline for Implementation |  Contributors/ Reviewers | Priority |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | 
 | 2 | All | Propose Technologies/tools to be used for: Change/Problem Management process, Configuration Management process, Implement Traceability Matrix | Izaskun de la Torre (SQS) | In process | - | All | |
-| 10 | Chapters 3.3 | QA Management | Izaskun de la Torre (SQS) | ToDo | 14.11.2013 | Open | Medium |
+| 10 | Chapters 3.3 | QA Management | Izaskun de la Torre (SQS) | In Progress | 20.11.2013 | Open | Medium |
 | 14 | Annexes C and D (to Chapters 4.2 and 4.3) | Roles: Elaborate RCM Software and Tool Chain, according to CENELEC | Jan Welte. Addressed 11/06/2013 | In progress (RCM Software done, Tool chain in progress) | 31.07.2013 | Open | Medium | 
 | 16 | Annex E (to Chapter 5) | Methods and Tools: Requirements &amp; Architecture (Preliminary and Maintain) | Marielle Petit-Doche. Addressed 11/06/2013 Accepted | In Progress | 21.06.2013 First Contributions 11.07.2013 Update | Open | Medium | 
 | 17 | Annex E (to Chapter 5) | Methods and Tools: Testing, Verification and Validation (Preliminary and Maintain) | Merlin Pokam. Addressed 11/06/2013 | | | | Medium |
 | 18 | Annex E (to Chapter 5) | Methods and Tools: Safety, Maintainability (Preliminary and Maintain) | Jan Welte. Addressed 11/06/2013 Accepted | | | | Medium |
-| 20 | Chapter 6.2 &amp; 6.3 | Documentation Structure (tool chain) - Quality Control and Monitoring | Izaskun de la Torre (SQS) - Jan Welte | In process | 08.11.2013 | Bernd Hekele - Jan Welte | Medium |
-| 22 | Chapter 8.1 | Prepare Traceability Matrix. Identify traceability requirements. | First draft (Izaskun de la Torre (SQS)), ?? | Matrix Draft done, text in progress | 08.11.2013 | | Medium |
+| 20 | Chapter 6.2 &amp; 6.3 | Documentation Structure (tool chain) - Quality Control and Monitoring | Izaskun de la Torre (SQS) - Jan Welte | 6.2 In process, 6.3 Done | 08.11.2013 | Bernd Hekele - Jan Welte | Medium |
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss - Peer Jacobsen| In progress | 31.07.2013 |  | High | 
 | 29 | Procedures | Code Review Process | Bernd Hekele | | 20.09.2013 (descripcion on QA Plan), External description XX.XX.XXXX | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
-| 36 | Chapter 7.1 | Quality Control and Monitoring Activities | SQS | In progress| 08.11.2013| | Medium | 
-| 37 | Chapters 5.3 | Quality Control and Monitoring Activities | SQS | ToDo | 14.11.2013 | Open | Medium |
+| 37 | Chapters 5.3 | Quality Control and Monitoring Activities | SQS | In Progress | 20.11.2013 | Open | Medium |
 
 #### Done tasks
 
@@ -40,6 +38,7 @@ Project BackLog to complete the QA Plan
 | 16 | Chapter 5 | Methods and Tools: Overview chapter and explanations for each subchapter | Izaskun de la Torre (SQS) | 22.05.2013 | |
 | 19 | Chapter 6 &amp; 6.1 | Introduction to the section and 6.1 | Izaskun de la Torre (SQS) | 12.07.2013 | Bernd Hekele - Jan Welte | 
 | 21 | Chapter 7 | Documentation Control, including the Review Process |  Ainhoa Gracia (SQS)| 28.08.2013 | |  |
+| 22 | Chapter 8.1 | Prepare Traceability Matrix. Identify traceability requirements. | Izaskun de la Torre (SQS) | 14.11.2013 | | |
 | 24 | Chapter 8.3 | Fault Management Process: review, complete and prepare. | Izaskun de la Torre (SQS) | 19.06.2013 |Bernd Hekele | 
 | 25 | Chapter 8.4 | Prepare a grieving handling process | Bernd Hekele | 18.07.2013 | |  
 | 26 | Chapter 9 | Supplier control | Izaskun de la Torre (SQS) | 22.07.2013 | All |  
@@ -48,6 +47,7 @@ Project BackLog to complete the QA Plan
 | 30 | Procedures | Training Process | Izaskun de la Torre (SQS) | 28.08.2013 | All | 
 | 32 | Template | Competence Matrix Template | Jan Welte | 20.09.2013 | All | 
 | 35 | Procedure | Nomenclature definition | Izaskun de la Torre (SQS) | 12.07.2013 | All | 
+| 36 | Chapter 7.1 | Quality Control and Monitoring Activities | Izaskun de la Torre (SQS) | 14.11.2013| |  | 
              
 #### QA Plan Deliveries
 
