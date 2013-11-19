@@ -3,10 +3,16 @@ The openETCS@ITEA2 project like most open source R&D projects do not have a trad
 While “Managers” make decisions, “Governance” tells people how decisions have to be made, who has to be involved and what procedures are to follow, in order to keep all decisions transparent and understandable for everyone involved and also for the outside world, which eventually may become a customer. In other words, "Governance" is to help people to get their job done in a way that everyone can understand and can follow. Compliance with “Governance” is expected to be best if those are involved, who have to follow them. Governance can start with a draft or “start value” and then gets adapted along the way by those people who need to follow that particular Governance. 
 Since rules are not falling out of the sky, we need to develop them and therefore this is also a development project like any other development project in this overall openETCS project.  This repository provides services and resources to accommodate this Governance Development.
 ### Services & Resources provided:
+
+#### [State of Deliverables](https://github.com/openETCS/governance/tree/master/State-of-Deliverables)
+A summary of all project deliverables including their current state and links to the actual documents. The state information is maintained by the work package leaders and updated at every month.
+
 #### [Minutes of weekly scrum meetings](https://github.com/openETCS/governance/tree/master/scrumMeetings)
 For each weekly GotoMeeting notes will be taken and posted as LaTeX as well as PDF formatted documents on this repository. Comments, remarks, or any change request should be posted within 7 days after the meeting by using the issue tracker, if possible at least 24 hours before the next scum meeting in oder to address this issue during the following meeting. Otherwise the meeting minutes are considered as generally accepted.
+
 #### [Project Management] (https://github.com/openETCS/governance/wiki/Project-Management)
 Learning from WP7 and WP4 we now start to give an weekly overview on upcoming events and work done.
+
 #### [PCC Meetings](https://github.com/openETCS/governance/tree/master/PCC-Meetings)
 * [1st PCC (14.04.2013)](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020130414%20PCC.pdf)
 * [2nd PCC (01.07.2013)](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020130701%20PCC.md)
