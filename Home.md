@@ -4,7 +4,7 @@ While “Managers” make decisions, “Governance” tells people how decisions
 Since rules are not falling out of the sky, we need to develop them and therefore this is also a development project like any other development project in this overall openETCS project.  This repository provides services and resources to accommodate this Governance Development.
 ### Services & Resources provided:
 
-#### [State of Deliverables](https://github.com/openETCS/governance/tree/master/State-of-Deliverables)
+#### [State of Deliverables](https://github.com/openETCS/governance/wiki/State-of-Deliverables)
 A summary of all project deliverables including their current state and links to the actual documents. The state information is maintained by the work package leaders and updated at every month.
 
 #### [Minutes of weekly scrum meetings](https://github.com/openETCS/governance/tree/master/scrumMeetings)
