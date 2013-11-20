@@ -1,6 +1,6 @@
 ### [WP1 Project Management](https://github.com/openETCS/management)
 
-**Remarks:** D1.3.1. Quality Assurance Plan is delayed due to changes in responsibilty.
+**Remarks:** D1.3.1. "Project Guide on Quality Assurance" is delayed due to changes in responsibilty.
 
 | no. | title  | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
