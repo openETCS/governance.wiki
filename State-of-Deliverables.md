@@ -1,4 +1,7 @@
 ### [WP1 Project Management](https://github.com/openETCS/management)
+
+**Remarks:** D1.3.1. Quality Assurance Plan is delayed due to changes in responsibilty.
+
 | no. | title  | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D1.1.1 | Report on final Project Plan and Meeting Agenda | 2013/Q1 | <font color="green">100%</font> | 2013/Q4|
@@ -10,7 +13,11 @@
 | D1.2.5 | Periodic Report | 2015/Q1 |  | |
 | D1.2.6 | Final Report | 2015/Q3 |  | |
 
+
 ### [WP2 Requirements for Open Proofs](https://github.com/openETCS/requirements)
+
+**Remarks: None.**
+
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D2.1 | [Report on existing methodologies](https://github.com/openETCS/requirements/blob/master/Reference/D2_1.pdf?raw=true) | 2013/Q1 | <font color="green">100%</font> | 2013/Q1 |
@@ -24,6 +31,9 @@
 | D2.9 | [Set of requirements for V&V](https://github.com/openETCS/requirements/blob/master/Reference/D2_6-9.pdf?raw=true) | 2013/Q2 | <font color="green">100%</font> | 2013/Q2 |
 
 ### [WP7 openETCS Tool Chain](https://github.com/openETCS/toolchain)
+
+**Remarks: None.**
+
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D7.1 | [Report on the final choice(s) for the primary tool chain (means of description, tool and platform)](https://github.com/openETCS/toolchain/blob/master/Deliverables/D7.1.pdf?raw=true)  | 2013/Q3 | <font color="green">100%</font> | 2013/Q3 |
@@ -33,6 +43,9 @@
 | D7.5 | Ecosystem Artefacts: Proposed Terms of use, Proposed Committer Agreements, Proposed IP Policy, Proposed Development Process Description, Development Process Guidelines, Infrastructure Documentation, Infrastructure Template, Evolution Report of previous Deliverables | 2015/Q2 | | |
 
 ### [WP3 Modelling - Code Generation](https://github.com/openETCS/modeling)
+
+**Remarks: None.**
+
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
 | D3.5 | System Specification Model | 2014/Q1 | | |
@@ -41,6 +54,9 @@
 | D3.8 | Open Source Code | 2015/Q2 | | |
 
 ### [WP4 Validation & Verification Strategy](https://github.com/openETCS/validation)
+
+**Remarks: None.**
+
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D4.1 | Report on V&V Plan & Methodology | 2013/Q3 | | 2013/Q4 |
@@ -55,6 +71,9 @@
 
 
 ### [WP5 openETCS Demonstrator](https://github.com/openETCS/demonstrator)
+
+**Remarks: None.**
+
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- | ----|
 | D5.1 | Functional Specification of Demonstrator | 2012/Q4 | | first draft available|
@@ -67,6 +86,9 @@
 | D5.3 | Report on Test results | 2015/Q2 | | |
 
 ### [WP6 Dissemination, Exploitation and Standardization](https://github.com/openETCS/Dissemination)
+
+**Remarks: None.**
+
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
 | D6.1| [Dissemination Plan and Report](https://github.com/openETCS/Dissemination/blob/master/D6.1_Dissemination_Plan_and_Report/dissemination_plan.pdf?raw=true) | 2013/Q1 | <font color="green">100%</font> | 2013/Q1 |
