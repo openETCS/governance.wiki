@@ -16,7 +16,7 @@
 
 ### [WP2 Requirements for Open Proofs](https://github.com/openETCS/requirements)
 
-**Remarks: None.**
+**Remarks:** None.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
@@ -32,7 +32,7 @@
 
 ### [WP7 openETCS Tool Chain](https://github.com/openETCS/toolchain)
 
-**Remarks: None.**
+**Remarks:** None.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
@@ -44,7 +44,7 @@
 
 ### [WP3 Modelling - Code Generation](https://github.com/openETCS/modeling)
 
-**Remarks: None.**
+**Remarks:** None.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
@@ -55,7 +55,7 @@
 
 ### [WP4 Validation & Verification Strategy](https://github.com/openETCS/validation)
 
-**Remarks: None.**
+**Remarks:** None.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
@@ -72,7 +72,7 @@
 
 ### [WP5 openETCS Demonstrator](https://github.com/openETCS/demonstrator)
 
-**Remarks: None.**
+**Remarks:** None.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- | ----|
@@ -87,7 +87,7 @@
 
 ### [WP6 Dissemination, Exploitation and Standardization](https://github.com/openETCS/Dissemination)
 
-**Remarks: None.**
+**Remarks:** None.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
