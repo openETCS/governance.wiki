@@ -10,13 +10,12 @@ Project BackLog to complete the QA Plan
 | 16 | Annex E (to Chapter 5) | Methods and Tools: Requirements &amp; Architecture (Preliminary and Maintain) | Marielle Petit-Doche. Addressed 11/06/2013 Accepted | In Progress | 21.06.2013 First Contributions 11.07.2013 Update | Open | Medium | 
 | 17 | Annex E (to Chapter 5) | Methods and Tools: Testing, Verification and Validation (Preliminary and Maintain) | Merlin Pokam. Addressed 11/06/2013 | | | | Medium |
 | 18 | Annex E (to Chapter 5) | Methods and Tools: Safety, Maintainability (Preliminary and Maintain) | Jan Welte. Addressed 11/06/2013 Accepted | | | | Medium |
-| 20 | Chapter 6.2 &amp; 6.3 | Documentation Structure (tool chain) - Quality Control and Monitoring | Izaskun de la Torre (SQS) - Jan Welte | 6.2 In process, 6.3 Done | 08.11.2013 | Bernd Hekele - Jan Welte | Medium |
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss - Peer Jacobsen| In progress | 31.07.2013 |  | High | 
 | 29 | Procedures | Code Review Process | Bernd Hekele | | 20.09.2013 (descripcion on QA Plan), External description XX.XX.XXXX | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
-| 37 | Chapters 5.3 | Quality Control and Monitoring Activities | SQS | In Progress | 20.11.2013 | Open | Medium |
+
 
 #### Done tasks
 
@@ -37,6 +36,7 @@ Project BackLog to complete the QA Plan
 | 15 | Chapter 4.4 | Elaborate Monitoring and Control Activities to be performed | Izaskun de la Torre (SQS) | 17.05.2013 | |
 | 16 | Chapter 5 | Methods and Tools: Overview chapter and explanations for each subchapter | Izaskun de la Torre (SQS) | 22.05.2013 | |
 | 19 | Chapter 6 &amp; 6.1 | Introduction to the section and 6.1 | Izaskun de la Torre (SQS) | 12.07.2013 | Bernd Hekele - Jan Welte | 
+| 20 | Chapter 6.2 &amp; 6.3 | Documentation Structure (tool chain) - Quality Control and Monitoring | Izaskun de la Torre (SQS) | 21.11.2013 | Bernd Hekele - Jan Welte | 
 | 21 | Chapter 7 | Documentation Control, including the Review Process |  Ainhoa Gracia (SQS)| 28.08.2013 | |  |
 | 22 | Chapter 8.1 | Prepare Traceability Matrix. Identify traceability requirements. | Izaskun de la Torre (SQS) | 14.11.2013 | | |
 | 24 | Chapter 8.3 | Fault Management Process: review, complete and prepare. | Izaskun de la Torre (SQS) | 19.06.2013 |Bernd Hekele | 
@@ -47,8 +47,9 @@ Project BackLog to complete the QA Plan
 | 30 | Procedures | Training Process | Izaskun de la Torre (SQS) | 28.08.2013 | All | 
 | 32 | Template | Competence Matrix Template | Jan Welte | 20.09.2013 | All | 
 | 35 | Procedure | Nomenclature definition | Izaskun de la Torre (SQS) | 12.07.2013 | All | 
-| 36 | Chapter 7.1 | Quality Control and Monitoring Activities | Izaskun de la Torre (SQS) | 14.11.2013| |  | 
-             
+| 36 | Chapter 7.1 | Quality Control and Monitoring Activities | Izaskun de la Torre (SQS) | 14.11.2013| |  
+| 37 | Chapters 5.3 | Quality Control and Monitoring Activities | SQS | 20.11.2013 ||
+            
 #### QA Plan Deliveries
 
 | Nr | Date | Back log IDs Implemented | Responsible | Contributors/Reviewers | 
