@@ -5,7 +5,7 @@
 | no. | title  | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D1.1.1 | Report on final Project Plan and Meeting Agenda | 2013/Q1 | <font color="green">100%</font> | 2013/Q4|
-| D1.3.1 | Project Guide on Quality Assurance | 2013/Q1 | late | 2013/Q4 |
+| D1.3.1 | Project Guide on Quality Assurance | 2013/Q1 | 95% | 2013/Q4 |
 | D1.2.1 | Periodic Report | 2013/Q1 | <font color="green">100%</font> |2013/Q1 |
 | D1.2.2 | Periodic Report | 2013/Q3 | <font color="green">100%</font> |2013/Q3 |
 | D1.2.3 | Periodic Report | 2014/Q1 |  | |
