@@ -1,6 +1,6 @@
 | ID | Title | Version | Owner | Contributors/ Reviewers |  State |  Delivery | Folder Link |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | 
-| | QA Plan | 0.10.3 | Izaskun de la Torre | Bernd Hekele - Jan Welte - Merlin Pokam - Marielle Petit-Doche - Klaus-Rüdiger Hase | In progress | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/master/QA%20Plan"> QAPlan </a> |
+| | QA Plan | 0.10.3 | Izaskun de la Torre | Bernd Hekele - Jan Welte - Merlin Pokam - Marielle Petit-Doche - Klaus-Rüdiger Hase | Under revision | 26/08/2013 | <a href = "https://github.com/openETCS/governance/tree/RC_QAPlan_0.10.3/QA%20Plan"> QAPlan </a> |
 | | Review Process | 0.2.1 | Ainhoa Gracia | Bernd Hekele - Jan Welte - Merlin Pokam - Michael Jastram - Klaus-Rüdiger Hase - Cyryl Cornu - Sylvain Baro | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Review%20Process"> ReviewProcess </a> | 
 | | Revision Process | 0.2.1 | Ainhoa Gracia | Bernd Hekele - Jan Welte - Merlin Pokam - Michael Jastram - Klaus-Rüdiger Hase - Cyryl Cornu - Sylvain Baro | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Review%20Process"> ReviewProcess </a> |
 | | Revision Review Process | 0.2.0 | Ainhoa Gracia | Bernd Hekele - Jan Welte - Merlin Pokam - Michael Jastram - Klaus-Rüdiger Hase - Cyryl Cornu - Sylvain Baro | Under review | 19/06/2013 | <a href = "https://github.com/openETCS/governance/tree/master/Review%20Process"> ReviewProcess </a> |
