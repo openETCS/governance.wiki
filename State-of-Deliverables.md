@@ -92,7 +92,7 @@
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
 | D6.1| [Dissemination Plan and Report](https://github.com/openETCS/Dissemination/blob/master/D6.1_Dissemination_Plan_and_Report/dissemination_plan.pdf?raw=true) | 2013/Q1 | <font color="green">100%</font> | 2013/Q1 |
-| D6.2 | Initial Exploitation Plan and Standardization Strategy, Open Source Business Model | 2013/Q4 | 35% | 2013/Q4 |  
+| D6.2 | Initial Exploitation Plan and Standardization Strategy, Open Source Business Model | 2013/Q4 | 40% | 2013/Q4 |  
 | D6.3 | Updated Dissemination Report | 2014/Q3 | | |
 | M6.1 | Midterm Workshop Organization | 2014/Q3 | | | 
 | D6.4 | Updated Exploitation Plan, Report Standardization | 2014/Q2 | | |
