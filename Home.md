@@ -19,6 +19,7 @@ Learning from WP7 and WP4 we now start to give an weekly overview on upcoming ev
 * [2nd PCC (01.07.2013)](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020130701%20PCC.md)
 * [3rd PCC (06.08.2013)](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020130806%20PCC.md)
 * [4th PCC (08.10.2013)](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020131008%20PCC.md)
+* [AGENDA 5th PCC (15.01.2014)](https://github.com/openETCS/governance/wiki/%7C-M:-2014.01.14...17-January-Munich-openETCS-Meetings-AGENDA#jan-15-pcc)
 
 PCC meeting minutes and the agenda of planned meetings here. Comments, remarks, or any change request should be posted within 30 days after the meeting by using the issue tracker, if possible at least 2 weeks before the next PCC meeting in oder to address this issue during the following meeting. Otherwise the meeting minutes are considered as generally accepted.
 #### [Quality Assurance Plan](https://github.com/openETCS/governance/tree/master/QA%20Plan)
