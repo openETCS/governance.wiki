@@ -23,7 +23,7 @@
 | D2.1 | [Report on existing methodologies](https://github.com/openETCS/requirements/blob/master/Reference/D2_1.pdf?raw=true) | 2013/Q1 | <font color="green">100%</font> | 2013/Q1 |
 | D2.2 | [Report on CENELEC standards](https://github.com/openETCS/requirements/blob/master/Reference/D2_2.pdf?raw=true) | 2013/Q1 | <font color="green">100%</font> | 2013/Q2 |
 | D2.3 | [Process definition](https://github.com/openETCS/requirements/blob/master/Reference/D2_3.pdf?raw=true) | 2013/Q2 | <font color="green">100%</font> | 2013/Q2 |
-| D2.4 | [Methods definition](https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf?raw=true) | 2013/Q1 | 90% | 2013/Q4 |
+| D2.4 | [Methods definition](https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf?raw=true) | 2013/Q1 | 95% | 2013/Q4 |
 | D2.5 | [Description of ETCS using those methodologies](https://github.com/openETCS/requirements/blob/master/Reference/D2_5.pdf?raw=true) | 2013/Q2 | <font color="green">100%</font> | 2013/Q2 |
 | D2.6 | [Requirements for the model](https://github.com/openETCS/requirements/blob/master/Reference/D2_6-9.pdf?raw=true) | 2013/Q2 | <font color="green">100%</font> | 2013/Q2 |
 | D2.7 | [Set of requirements for API, tools, V&V](https://github.com/openETCS/requirements/blob/master/Reference/D2_6-9.pdf?raw=true) | 2013/Q2 | <font color="green">100%</font> | 2013/Q2 |
