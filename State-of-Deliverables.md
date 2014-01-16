@@ -48,8 +48,8 @@
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
-| D3.5 | System Specification Model | 2014/Q1 | | |
-| D3.6 | Functional Model | 2014/Q3 | | |
+| D3.5 | System Specification Model | 2014/Q1 | 10% | |
+| D3.6 | Functional Model | 2014/Q3 | 10% | |
 | D3.7 | System architecture model with physical allocation | 2014/Q4 | | |
 | D3.8 | Open Source Code | 2015/Q2 | | |
 
