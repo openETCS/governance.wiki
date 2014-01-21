@@ -61,7 +61,7 @@
 | ---- | ---- | ---- | ---- | ---- |
 | D4.1 | Report on V&V Plan & Methodology | 2013/Q3 | <font color="green">100%</font> | 2013/Q3 |
 | D4.2.1 | 1st V&V report on model | 2013/Q4 | 60% |  2014/Q1 |
-| D4.2.2 | 1st V&V report on implementation / code | 2013/Q4 | <font color="green">100%</font> |  2013/Q4 |
+| D4.2.2 | 1st V&V report on implementation / code | 2013/Q4 | 95% |  2013/Q4 |
 | D4.2.3 | Safety Plan | 2013/Q4 | 50% |  2014/Q1 |
 | D4.3.1 | Final V&V Report on model | 2015/Q1 | | |
 | D4.3.2 | Final V&V Report on implementation / code | 2015/Q1 | | |
