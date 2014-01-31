@@ -5,7 +5,7 @@
 | no. | title  | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D1.1.1 | Report on final Project Plan and Meeting Agenda | 2013/Q1 | <font color="green">100%</font> | 2013/Q4|
-| D1.3.1 | Project Guide on Quality Assurance | 2013/Q1 | 95% | 2013/Q4 |
+| D1.3.1 | [Project Guide on Quality Assurance](https://github.com/openETCS/governance/blob/master/QA%20Plan/D1.3.1_QA_Plan.pdf?raw=true) | 2013/Q1 | 100% | 2014/Q1 |
 | D1.2.1 | [Periodic Report](https://community.itea2.org/project/report-item/view?item=316) | 2013/Q1 | <font color="green">100%</font> |2013/Q1 |
 | D1.2.2 | [Periodic Report](https://community.itea2.org/project/report-item/view?item=520) | 2013/Q3 | <font color="green">100%</font> |2013/Q3 |
 | D1.2.3 | Periodic Report | 2014/Q1 | 10% | |
