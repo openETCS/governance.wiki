@@ -8,7 +8,7 @@
 | D1.3.1 | [Project Guide on Quality Assurance](https://github.com/openETCS/governance/blob/master/QA%20Plan/D1.3.1_QA_Plan.pdf?raw=true) | 2013/Q1 | 100% | 2014/Q1 |
 | D1.2.1 | [Periodic Report](https://community.itea2.org/project/report-item/view?item=316) | 2013/Q1 | <font color="green">100%</font> |2013/Q1 |
 | D1.2.2 | [Periodic Report](https://community.itea2.org/project/report-item/view?item=520) | 2013/Q3 | <font color="green">100%</font> |2013/Q3 |
-| D1.2.3 | Periodic Report | 2014/Q1 | 10% | |
+| D1.2.3 | Periodic Report | 2014/Q1 | 30% | |
 | D1.2.4 | Periodic Report | 2014/Q3 |  | |
 | D1.2.5 | Periodic Report | 2015/Q1 |  | |
 | D1.2.6 | Final Report | 2015/Q3 |  | |
