@@ -59,7 +59,7 @@
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
-| D4.1 | Report on V&V Plan & Methodology | 2013/Q3 | <font color="green">100%</font> | 2013/Q3 |
+| D4.1 | Report on V&V Plan & Methodology | 2013/Q3 | <font color="green">100%</font> | 2013/Q4 |
 | D4.2.1 | 1st V&V report on model | 2013/Q4 | 95% in review |  2014/Q1 |
 | D4.2.2 | 1st V&V report on implementation / code | 2013/Q4 | 95% in review |  2014/Q1 |
 | D4.2.3 | Safety Plan | 2013/Q4 | 95% in review |  2014/Q1 |
