@@ -9,7 +9,7 @@ Project BackLog to complete the QA Plan
 | 17 | Annex E | Methods and Tools: Testing, Verification and Validation (table 23, 25 and 26)(Preliminary and Maintain) | Marc Behrens, Hardi Hungar | | | | Medium |
 | 18 | Annex E | Methods and Tools: Safety, Maintainability (Preliminary and Maintain) | Jan Welte. Addressed 11/06/2013 Accepted | | | | Medium |
 | 23 | Chapter 8.2 and 8.5 | Prepare SCMP | Jürgen Weiss - Peer Jacobsen| In progress | 31.07.2013 |  | High | 
-| 29 | Procedures | Code Review Process | Bernd Hekele | | 20.09.2013 (descripcion on QA Plan), External description XX.XX.XXXX | | Medium | 
+| 29 | Procedures | Code Review Process | Jan | | xx.xx.xx (descripcion on QA Plan), External description XX.XX.XXXX | | Medium | 
 | 31 | Procedure | How to make a dissemination | Stefan Rieger | | | | Medium | 
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
@@ -17,12 +17,11 @@ Project BackLog to complete the QA Plan
 | 36 | Plan | Maintenance Plan | | | | | Medium | 
 | 37 | Chapter 2.1.3 | Include openETCS scrum process | SQS | |06.03.2014 | | Medium | 
 | 38 | Chapter 3.2.1 | Include SW life-cycle and activities | SQS and Jan Welte| | | | High | 
-| 39 | Chapter 3.2.2 | Include Tool chain life-cycle and activities | SQS and Cecile??| | | | High | 
-| 39 | Chapter 3.2.2 | Include Tool chain life-cycle and activities | SQS and Cecile??| | | | High | 
-| 40 | Chapter 5.2.1 | Selected tools | | | | | High | 
-| 41 | Chapter 5.2.2 | Metrics Covered | | | | | High | 
+| 39 | Chapter 3.2.2 | Include Tool chain life-cycle and activities | SQS and Cecile| | | | High | 
+| 40 | Chapter 5.2.1 | Selected tools |Jan and Cecile | | | | High | 
+| 41 | Chapter 5.2.2 | Metrics Covered | Jan and Cecile | | | | High | 
 | 42 | Chapter 6.1 | Map the list of documents | SQS and Jan Welte| | | | High |
-| 43 | Chapter 6.2 | Map the list of documents | SQS and Cecile???| | | | High |
+| 43 | Chapter 6.2 | Map the list of documents | SQS and Cecile| | | | High |
 | 44 | Chapter 11 | Preliminary list of functions and list of risks | SQS | | | | High | 
 
 #### Done tasks
