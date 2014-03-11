@@ -22,7 +22,7 @@ Project BackLog to complete the QA Plan
 | 41 | Chapter 5.2.2 | Metrics Covered | Jan and Cecile | | | | High | 
 | 42 | Chapter 6.1 | Map the list of documents | SQS and Jan Welte| | | | High |
 | 43 | Chapter 6.2 | Map the list of documents | SQS and Cecile| | | | High |
-| 44 | Chapter 11 | Preliminary list of functions and list of risks | SQS | | | | High | 
+| 44 | Chapter 11 | Preliminary list of functions and list of risks | SQS | First version | 10.03.2014 | | High | 
 
 #### Done tasks
 
