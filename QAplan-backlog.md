@@ -22,7 +22,7 @@ Project BackLog to complete the QA Plan
 | 41 | Chapter 5.2.2 | Metrics Covered | Jan and Cecile | | | | High | 
 | 42 | Chapter 6.1 | Map the list of documents | SQS and Jan Welte| | | | High |
 | 43 | Chapter 6.2 | Map the list of documents | SQS and Cecile| | | | High |
-| 44 | Chapter 11 | Preliminary list of functions and list of risks | SQS | First version | 10.03.2014 | | High | 
+ 
 
 #### Done tasks
 
@@ -58,6 +58,7 @@ Project BackLog to complete the QA Plan
 | 35 | Procedure | Nomenclature definition | Izaskun de la Torre (SQS) | 12.07.2013 | All | 
 | 36 | Chapter 7.1 | Quality Control and Monitoring Activities | Izaskun de la Torre (SQS) | 14.11.2013| |  
 | 37 | Chapters 5.3 | Quality Control and Monitoring Activities | SQS | 20.11.2013 ||
+| 44 | Chapter 11 | Preliminary list of functions and list of risks | Izaskun de la Torre (SQS) | 10.03.2014 | |
             
 #### QA Plan Deliveries
 
