@@ -14,14 +14,15 @@ Project BackLog to complete the QA Plan
 | 33 | Template | Expert Database Template | ?? | | | | Medium | 
 | 34 | Guidelines | Expert Selection Guidelines | SQS | | | | Medium | 
 | 35 | Annexes D  | Complete RCM Tool Chain, according to CENELEC (specific competences) | | | | | Medium | 
-| 36 | Plan | Maintenance Plan | | | | | Medium | 
-| 37 | Chapter 2.1.3 | Include openETCS scrum process | SQS | |06.03.2014 | | Medium | 
+| 36 | Plan | Maintenance Plan |SQS (index, overview) | | | | Medium | 
+| 37 | Chapter 2.1.3 | Include openETCS scrum process | SQS | |14.04.2014 | | Medium | 
 | 38 | Chapter 3.2.1 | Include SW life-cycle and activities | SQS and Jan Welte| | | | High | 
 | 39 | Chapter 3.2.2 | Include Tool chain life-cycle and activities | SQS and Cecile| | | | High | 
 | 40 | Chapter 5.2.1 | Selected tools |Jan and Cecile | | | | High | 
 | 41 | Chapter 5.2.2 | Metrics Covered | Jan and Cecile | | | | High | 
 | 42 | Chapter 6.1 | Map the list of documents | SQS and Jan Welte| | | | High |
 | 43 | Chapter 6.2 | Map the list of documents | SQS and Cecile| | | | High |
+| 44 | Plan | Software Release and Deployment Plan | Bernd Hekele | | | | Medium | 
  
 
 #### Done tasks
