@@ -49,10 +49,11 @@
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
-| D3.5 | System Specification Model | 2014/Q1 | 10% | |
-| D3.6 | Functional Model | 2014/Q3 | 10% | |
-| D3.7 | System architecture model with physical allocation | 2014/Q4 | | |
-| D3.8 | Open Source Code | 2015/Q2 | | |
+| D3.5 | First iteration of system specification model | 2014/Q2 | 40% | 2014/Q3 |
+| D3.6 | First iteration of functional model | 2014/Q2 | 10% | 2014/Q3 |
+| - | n-th iteration of system specification model (D3.5.n) and of func-tional model (D3.6.n) | regular releases | | |
+| D3.7 | System architecture model with physical allocation | 2015/Q3 | | |
+| D3.8 | Open Source Code | 2015/Q4 | | |
 
 ### [WP4 Validation & Verification Strategy](https://github.com/openETCS/validation)
 
@@ -64,11 +65,11 @@
 | D4.2.1 | 1st V&V report on model | 2013/Q4 | 95% in review |  2014/Q2 |
 | D4.2.2 | 1st V&V report on implementation / code | 2013/Q4 | 95% in review |  2014/Q2 |
 | D4.2.3 | Safety Plan | 2013/Q4 | 95% in review |  2014/Q2 |
-| D4.3.1 | Final V&V Report on model | 2015/Q1 | | |
-| D4.3.2 | Final V&V Report on implementation / code | 2015/Q1 | | |
-| D4.3.3 | Final V&V Report on tool chain / process | 2015/Q1 | | |
-| D4.4 | Final V&V Report | 2015/Q2 | | |
-| D4.5 | Internal Assessment Report | 2015/Q2 | | |
+| D4.3.1 | Final V&V Report on model | 2015/Q4 | | |
+| D4.3.2 | Final V&V Report on implementation / code | 2015/Q4 | | |
+| D4.3.3 | Final V&V Report on tool chain / process | 2015/Q4 | | |
+| D4.4 | Final V&V Report | 2015/Q4 | | |
+| D4.5 | Internal Assessment Report | 2015/Q4 | | |
 
 
 ### [WP5 openETCS Demonstrator](https://github.com/openETCS/demonstrator)
@@ -78,13 +79,13 @@
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- | ----|
 | D5.1 | [Functional Specification of Demonstrator](https://github.com/openETCS/demonstrator/blob/master/Documentation/D5.1%20Functional%20Specifications/demonstrator_functional_specifications_v01.pdf?raw=true) | 2012/Q4 | 95% | 2014/Q2, in review|
-| M5.1 | First iteration of OBU Simulator available | 2013/Q4 | 80% | 2014/Q2|
-| M5.2 | Data for testing available | 2014/Q1 | | 2014/Q2 |
-| M5.3 | Preliminary test Environment with Logical interfaces and remote access | 2014/Q2 | 30% | 2014/Q3 |
-| M5.4 | Test Environment with Logical interfaces and remote access available | 2014/Q3 | | |
-| D5.2 | OBU Simulator Demonstrator | 2014/Q4 | | |
-| M5.5 | Main Tests Executed | 2015/Q2 | | |
-| D5.3 | Report on Test results | 2015/Q2 | | |
+| M5.1 | First iteration of OBU Simulator available | 2014/Q3 | 80% | 2014/Q2|
+| M5.2 | Data for testing available | 2014/Q3 | | 2014/Q2 |
+| M5.3 | Preliminary test Environment with Logical interfaces and remote access | 2014/Q4 | 30% | 2014/Q3 |
+| M5.4 | Test Environment with Logical interfaces and remote access available | 2015/Q1 | | |
+| D5.2 | OBU Simulator Demonstrator | 2015/Q2 | | |
+| M5.5 | Main Tests Executed | 2015/Q4 | | |
+| D5.3 | Report on Test results | 2015/Q4 | | |
 
 ### [WP6 Dissemination, Exploitation and Standardization](https://github.com/openETCS/Dissemination)
 
@@ -96,6 +97,6 @@
 | D6.2 | [Initial Exploitation Plan and Standardization Strategy, Open Source Business Model](https://github.com/openETCS/dissemination-management/blob/master/D6.2_Initial_Exploitation_Plan_and_Standardization_Strategy/D6.2_Initial_Exploitation_Plan_and_Standardization_Strategy.pdf?raw=true) | 2013/Q4 | 100% | 2014/Q1 |  
 | D6.3 | Updated Dissemination Report | 2014/Q3 | | |
 | M6.1 | Midterm Workshop Organization | 2014/Q3 | | | 
-| D6.4 | Updated Exploitation Plan, Report Standardization | 2014/Q2 | | |
-| D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q2 | | |
-| M6.2 | Final Workshop Organization | 2015/Q2 | | |
+| D6.4 | Updated Exploitation Plan, Report Standardization | 2014/Q4 | | |
+| D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q4 | | |
+| M6.2 | Final Workshop Organization | 2015/Q4 | | |
