@@ -11,7 +11,8 @@
 | D1.2.3 | [Periodic Report](https://community.itea3.org/project/report-item/view?item=565) | 2014/Q1 | 100% | 2014/Q1 |
 | D1.2.4 | Periodic Report | 2014/Q3 |  | |
 | D1.2.5 | Periodic Report | 2015/Q1 |  | |
-| D1.2.6 | Final Report | 2015/Q3 |  | |
+| D1.2.6 | Periodic Report | 2015/Q3 |  | |
+| D1.1.2 | Final Report | 2015/Q4 |  | |
 
 
 ### [WP2 Requirements for Open Proofs](https://github.com/openETCS/requirements)
