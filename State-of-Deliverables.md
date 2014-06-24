@@ -78,7 +78,7 @@
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- | ----|
-| D5.1 | [Functional Specification of Demonstrator](https://github.com/openETCS/demonstrator/blob/master/Documentation/D5.1%20Functional%20Specifications/demonstrator_functional_specifications_v01.pdf?raw=true) | 2012/Q4 | 95% | 2014/Q2, in review|
+| D5.1 | [Functional Specification of Demonstrator](https://github.com/openETCS/demonstrator/blob/master/Documentation/D5.1%20Functional%20Specifications/demonstrator_functional_specifications_v01.pdf?raw=true) | 2014/Q2 | 95% | 2014/Q2, in review|
 | M5.1 | First iteration of OBU Simulator available | 2014/Q3 | 80% | 2014/Q2|
 | M5.2 | Data for testing available | 2014/Q3 | | 2014/Q2 |
 | M5.3 | Preliminary test Environment with Logical interfaces and remote access | 2014/Q4 | 30% | 2014/Q3 |
