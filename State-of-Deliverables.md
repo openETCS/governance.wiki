@@ -17,7 +17,7 @@
 
 ### [WP2 Requirements for Open Proofs](https://github.com/openETCS/requirements)
 
-**Remarks:** The completion of D2.4 had been postponed after the final decision on the tool chain by WP7. The document is currently in review.
+**Remarks:** The completion of D2.4 had been postponed after the final decision on the tool chain by WP7.
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
