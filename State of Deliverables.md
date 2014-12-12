@@ -97,6 +97,6 @@
 | D6.2 | [Initial Exploitation Plan and Standardization Strategy, Open Source Business Model](https://github.com/openETCS/dissemination-management/blob/master/D6.2_Initial_Exploitation_Plan_and_Standardization_Strategy/D6.2_Initial_Exploitation_Plan_and_Standardization_Strategy.pdf?raw=true) | 2013/Q4 | 100% | 2014/Q1 |  
 | D6.3 | Updated Dissemination Report | 2014/Q3 | 100% | 2014/Q4 |
 | M6.1 | Midterm Workshop Organization | 2014/Q3 | 100% | 2014/Q3 | 
-| D6.4 | Updated Exploitation Plan, Report Standardization | 2014/Q4 | 30% | 2014/Q4 |
+| D6.4 | Updated Exploitation Plan, Report Standardization | 2014/Q4 | 70% | 2014/Q4 |
 | D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q4 | | |
 | M6.2 | Final Workshop Organization | 2015/Q4 | | |
