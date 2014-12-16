@@ -49,8 +49,8 @@
 
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ----|
-| D3.5 | First iteration of system specification model | 2014/Q2 | 99% | 2014/Q4 |
-| D3.6 | First iteration of functional model | 2014/Q2 | 95% | 2014/Q4 |
+| D3.5 | First iteration of system specification model | 2014/Q2 | 100% | 2014/Q4 |
+| D3.6 | First iteration of functional model | 2014/Q2 | 100% | 2014/Q4 |
 | - | n-th iteration of system specification model (D3.5.n) and of func-tional model (D3.6.n) | regular releases | | |
 | D3.7 | System architecture model with physical allocation | 2015/Q3 | | |
 | D3.8 | Open Source Code | 2015/Q4 | | |
