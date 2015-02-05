@@ -38,7 +38,7 @@
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D7.1 | [Report on the final choice(s) for the primary tool chain (means of description, tool and platform)](https://github.com/openETCS/toolchain/blob/master/Deliverables/D7.1.pdf?raw=true)  | 2013/Q3 | <font color="green">100%</font> | 2013/Q3 |
-| D7.2 | [Report on all aspects of secondary tooling (results of T7.2)](https://github.com/openETCS/toolchain/blob/master/Deliverables/D7_2.pdf?raw=true) | 2013/Q3 |100% | 2014/Q1 |
+| D7.2 | [Report on all aspects of secondary tooling (results of T7.2)](https://github.com/openETCS/toolchain/blob/master/Deliverables/D7.2.pdf?raw=true) | 2013/Q3 |100% | 2014/Q1 |
 | D7.3 | [Tool chain qualification process description](https://github.com/openETCS/toolchain/blob/master/Deliverables/D7.3.pdf?raw=true) | 2014/Q1 | 100% | 2014/Q4
 | D7.4 | [Tool chain first release](https://github.com/openETCS/toolchain/blob/master/Deliverables/D7.4.pdf?raw=true) | 2014/Q1 | <font color="green">100%</font> | 2013/Q4 |
 | D7.5 | Ecosystem Artefacts: Proposed Terms of use, Proposed Committer Agreements, Proposed IP Policy, Proposed Development Process Description, Development Process Guidelines, Infrastructure Documentation, Infrastructure Template, Evolution Report of previous Deliverables | 2015/Q4 | <font color="green">ongoing</font> | Postponed to Q4 due to project extension. |
