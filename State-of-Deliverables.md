@@ -10,7 +10,7 @@
 | D1.2.2 | [Periodic Report](https://community.itea2.org/project/report-item/view?item=520) | 2013/Q3 | <font color="green">100%</font> |2013/Q3 |
 | D1.2.3 | [Periodic Report](https://community.itea3.org/project/report-item/view?item=565) | 2014/Q1 | 100% | 2014/Q1 |
 | D1.2.4 | Periodic Report | 2014/Q3 | 100% | 2014/Q3 |
-| D1.2.5 | Periodic Report | 2015/Q1 | 90% | 2015/Q1|
+| D1.2.5 | Periodic Report | 2015/Q1 | 100% | 2015/Q1|
 | D1.2.6 | Periodic Report | 2015/Q3 |  | |
 | D1.1.2 | Final Report | 2015/Q4 |  | |
 
