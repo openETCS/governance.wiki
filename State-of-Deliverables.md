@@ -62,9 +62,9 @@
 | no. | title | due | state | actual/planned delivery |
 | ---- | ---- | ---- | ---- | ---- |
 | D4.1 | [Report on V&V Plan & Methodology](https://github.com/openETCS/validation/blob/master/VerificationAndValidationPlan/WP41-VerificationAndValidationPlan.pdf?raw=true) | 2013/Q3 | <font color="green">100%</font> | 2013/Q4 |
-| D4.2.1 | 1st V&V report on model | 2013/Q4 | 100% |  2015/Q1 |
-| D4.2.2 | 1st V&V report on implementation / code | 2013/Q4 | 100% |  2015/Q1 |
-| D4.2.3 | Safety Plan | 2013/Q4 | 100% |  2015/Q1 |
+| D4.2.1 | [1st V&V report on model](https://github.com/openETCS/validation/blob/master/Reports/D4.2/D4.2.1-VV-Model/D4.2.1.pdf) | 2013/Q4 | 100% |  2015/Q1 |
+| D4.2.2 | [1st V&V report on implementation / code](https://github.com/openETCS/validation/blob/master/Reports/D4.2/D4.2.2-VV-Implementation/D4.2.2.pdf) | 2013/Q4 | 100% |  2015/Q1 |
+| D4.2.3 | [Safety Plan](https://github.com/openETCS/validation/blob/master/Reports/D4.2/D.4.2.3-VV-Hazard-and-Risk/OpenETCS_D-4-2-3_Hazard-and-Risk-Analysis-Methodology.pdf) | 2013/Q4 | 100% |  2015/Q1 |
 | D4.3.1 | Final V&V Report on model | 2015/Q4 | | |
 | D4.3.2 | Final V&V Report on implementation / code | 2015/Q4 | | |
 | D4.3.3 | Final V&V Report on tool chain / process | 2015/Q4 | | |
