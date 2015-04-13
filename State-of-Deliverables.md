@@ -81,7 +81,7 @@
 | D5.1 | [Functional Specification of Demonstrator](https://github.com/openETCS/demonstrator/blob/master/Documentation/D5.1%20Functional%20Specifications/demonstrator_functional_specifications.pdf) | 2014/Q2 | 100% | 2014/Q3 |
 | M5.1 | [First iteration of OBU Simulator available](https://github.com/openETCS/demonstrator/blob/master/Documentation/M5.x_Delivrables/M5.1_OBU_Simulator/M5.1_OBU_Simulator.pdf) | 2014/Q3 | 100% | 2014/Q3 |
 | M5.2 | Data for testing available | 2014/Q3 | 10% | 2015/Q1 |
-| M5.3 | [Preliminary test Environment with Logical interfaces and remote access](https://github.com/openETCS/demonstrator/blob/master/Documentation/M5.x_Delivrables/M5.3_Preliminary_Test_Environment/M5.3_Test_Environment_User_guide.pdf) | 2014/Q4 | 95% | 2015/Q1, in review |
+| M5.3 | [Preliminary test Environment with Logical interfaces and remote access](https://github.com/openETCS/demonstrator/blob/master/Documentation/M5.x_Delivrables/M5.3_Preliminary_Test_Environment/M5.3_Test_Environment_User_guide.pdf) | 2014/Q4 | 100% | 2015/Q1 |
 | M5.4 | Test Environment with Logical interfaces and remote access available | 2015/Q1 | 10% | 2015/Q2 |
 | D5.2 | OBU Simulator Demonstrator | 2015/Q2 | | |
 | M5.5 | Main Tests Executed | 2015/Q4 | | |
@@ -97,6 +97,6 @@
 | D6.2 | [Initial Exploitation Plan and Standardization Strategy, Open Source Business Model](https://github.com/openETCS/dissemination-management/blob/master/D6.2_Initial_Exploitation_Plan_and_Standardization_Strategy/D6.2_Initial_Exploitation_Plan_and_Standardization_Strategy.pdf?raw=true) | 2013/Q4 | 100% | 2014/Q1 |  
 | D6.3 | [Updated Dissemination Report](https://github.com/openETCS/Dissemination/blob/master/D6.3_Updated_Dissemination_Plan_and_Report/dissemination_plan.pdf?raw=true) | 2014/Q3 | 100% | 2014/Q4 |
 | M6.1 | [Midterm Workshop Organization](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) | 2014/Q3 | 100% | 2014/Q3 | 
-| D6.4 | [Updated Exploitation Plan, Report Standardization](https://github.com/openETCS/dissemination-management/blob/master/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report.pdf?raw=true) | 2014/Q4 | 95% | 2015/Q1 |
+| D6.4 | [Updated Exploitation Plan, Report Standardization](https://github.com/openETCS/dissemination-management/blob/master/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report.pdf?raw=true) | 2014/Q4 | 100% | 2015/Q1 |
 | D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q4 | | |
 | M6.2 | Final Workshop Organization | 2015/Q4 | | |
