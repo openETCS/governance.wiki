@@ -82,7 +82,7 @@
 | M5.1 | [First iteration of OBU Simulator available](https://github.com/openETCS/demonstrator/blob/master/Documentation/M5.x_Delivrables/M5.1_OBU_Simulator/M5.1_OBU_Simulator.pdf) | 2014/Q3 | 100% | 2014/Q3 |
 | M5.2 | Data for testing available | 2014/Q3 | 10% | 2015/Q3 |
 | M5.3 | [Preliminary test Environment with Logical interfaces and remote access](https://github.com/openETCS/demonstrator/blob/master/Documentation/M5.x_Delivrables/M5.3_Preliminary_Test_Environment/M5.3_Test_Environment_User_guide.pdf) | 2014/Q4 | 100% | 2015/Q1 |
-| M5.4 | Test Environment with Logical interfaces and remote access available | 2015/Q1 | 70% | 2015/Q2 |
+| M5.4 | Test Environment with Logical interfaces and remote access available | 2015/Q1 | 70% | 2015/Q3 |
 | D5.2 | OBU Simulator Demonstrator | 2015/Q2 | 50% | |
 | M5.5 | Main Tests Executed | 2015/Q4 | | |
 | D5.3 | Report on Test results | 2015/Q4 | | |
