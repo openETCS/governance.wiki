@@ -98,5 +98,5 @@
 | D6.3 | [Updated Dissemination Report](https://github.com/openETCS/Dissemination/blob/master/D6.3_Updated_Dissemination_Plan_and_Report/dissemination_plan.pdf?raw=true) | 2014/Q3 | 100% | 2014/Q4 |
 | M6.1 | [Midterm Workshop Organization](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) | 2014/Q3 | 100% | 2014/Q3 | 
 | D6.4 | [Updated Exploitation Plan, Report Standardization](https://github.com/openETCS/dissemination-management/blob/master/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report.pdf?raw=true) | 2014/Q4 | 100% | 2015/Q1 |
-| D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q4 | 80% | 2015/Q4 |
-| M6.2 | Final Workshop Organization | 2015/Q4 | 50% | 2015/Q4 |
+| D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q4 | 100% | 2015/Q4 |
+| M6.2 | [Final Workshop Organization](https://github.com/openETCS/17Dec15UnConference) | 2015/Q4 | 80% | 2015/Q4 |
