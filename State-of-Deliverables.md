@@ -12,7 +12,7 @@
 | D1.2.4 | Periodic Report | 2014/Q3 | 100% | 2014/Q3 |
 | D1.2.5 | Periodic Report | 2015/Q1 | 100% | 2015/Q1 |
 | D1.2.6 | Periodic Report | 2015/Q3 | 100% | 2015/Q3 |
-| D1.1.2 | Final Report | 2015/Q4 |  | |
+| D1.1.2 | Final Report | 2016/Q1 | 10% | |
 
 
 ### [WP2 Requirements for Open Proofs](https://github.com/openETCS/requirements)
@@ -51,9 +51,9 @@
 | ---- | ---- | ---- | ---- | ----|
 | D3.5 | [First iteration of system specification model](https://github.com/openETCS/modeling/blob/master/deliverables/D3.5.1.pdf?raw=true) | 2014/Q2 | 100% | 2014/Q4 |
 | D3.6 | [First iteration of functional model](https://github.com/openETCS/modeling/blob/master/deliverables/D3.6.1.pdf?raw=true) | 2014/Q2 | 100% | 2014/Q4 |
-| - | n-th iteration of system specification model (D3.5.n) and of functional model (D3.6.n) | regular releases | | |
-| D3.7 | System architecture model with physical allocation | 2015/Q3 | | |
-| D3.8 | Open Source Code | 2015/Q4 | | |
+| - | n-th iteration of system specification model (D3.5.n) and of functional model (D3.6.n) | regular releases | - | - |
+| D3.7 | System architecture model with physical allocation | 2015/Q3 | 100% | 2015/Q4 |
+| D3.8 | Open Source Code | 2015/Q4 | 100% | 2015/Q4 |
 
 ### [WP4 Validation & Verification Strategy](https://github.com/openETCS/validation)
 
@@ -65,11 +65,11 @@
 | D4.2.1 | [1st V&V report on model](https://github.com/openETCS/validation/blob/master/Reports/D4.2/D4.2.1-VV-Model/D4.2.1.pdf) | 2013/Q4 | 100% |  2015/Q1 |
 | D4.2.2 | [1st V&V report on implementation / code](https://github.com/openETCS/validation/blob/master/Reports/D4.2/D4.2.2-VV-Implementation/D4.2.2.pdf) | 2013/Q4 | 100% |  2015/Q1 |
 | D4.2.3 | [Safety Plan](https://github.com/openETCS/validation/blob/master/Reports/D4.2/D.4.2.3-VV-Hazard-and-Risk/OpenETCS_D-4-2-3_Hazard-and-Risk-Analysis-Methodology.pdf) | 2013/Q4 | 100% |  2015/Q1 |
-| D4.3.1 | Final V&V Report on model | 2015/Q4 | | |
-| D4.3.2 | Final V&V Report on implementation / code | 2015/Q4 | | |
-| D4.3.3 | Final V&V Report on tool chain / process | 2015/Q4 | | |
-| D4.4 | Final V&V Report | 2015/Q4 | | |
-| D4.5 | Internal Assessment Report | 2015/Q4 | | |
+| D4.3.1 | Final V&V Report on model | 2015/Q4 | 100% | 2015/Q4 |
+| D4.3.2 | Final V&V Report on implementation / code | 2015/Q4 | 100% | 2015/Q4 |
+| D4.3.3 | Final V&V Report on tool chain / process | 2015/Q4 | 100%| 2015/Q4 |
+| D4.4 | Final V&V Report | 2015/Q4 | 100% | 2015/Q4 |
+| D4.5 | Internal Assessment Report | 2015/Q4 | 100% | 2015/Q4 |
 
 
 ### [WP5 openETCS Demonstrator](https://github.com/openETCS/demonstrator)
@@ -83,7 +83,7 @@
 | M5.2 | Data for testing available | 2014/Q3 | 100% | 2015/Q4 |
 | M5.3 | [Preliminary test Environment with Logical interfaces and remote access](https://github.com/openETCS/demonstrator/blob/master/Documentation/M5.x_Delivrables/M5.3_Preliminary_Test_Environment/M5.3_Test_Environment_User_guide.pdf) | 2014/Q4 | 100% | 2015/Q1 |
 | M5.4 | Test Environment with Logical interfaces and remote access available | 2015/Q1 | 100% | 2015/Q4 |
-| D5.2 | OBU Simulator Demonstrator | 2015/Q2 | 50% | 2015/Q4 |
+| D5.2 | OBU Simulator Demonstrator | 2015/Q2 | 100% | 2015/Q4 |
 | M5.5 | Main Tests Executed | 2015/Q4 | 100% | 2015/Q4 |
 | D5.3 | Report on Test results | 2015/Q4 | 100% | 2015/Q4 |
 
@@ -99,4 +99,4 @@
 | M6.1 | [Midterm Workshop Organization](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) | 2014/Q3 | 100% | 2014/Q3 | 
 | D6.4 | [Updated Exploitation Plan, Report Standardization](https://github.com/openETCS/dissemination-management/blob/master/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report/D6.4_Updated_Exploitation_Plan_and_Standardisation_Report.pdf?raw=true) | 2014/Q4 | 100% | 2015/Q1 |
 | D6.5 | Final Dissemination Report, Final Exploitation Plan, Final Standardization Report | 2015/Q4 | 100% | 2015/Q4 |
-| M6.2 | [Final Workshop Organization](https://github.com/openETCS/17Dec15UnConference) | 2015/Q4 | 80% | 2015/Q4 |
+| M6.2 | [Final Workshop Organization](https://github.com/openETCS/17Dec15UnConference) | 2015/Q4 | 100% | 2015/Q4 |
